@@ -699,6 +699,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Best Latest Apps PDF 转 Markdown](https://bestlatestapps.com/tools/pdf-to-markdown/) - 免费的浏览器页面，用 pdf.js 读取含文本层的 PDF 并生成 Markdown：较大的文字行转为 # 至 ### 标题，项目符号和编号行转为列表，相邻行合并为段落，可选用 --- 标记分页并下载 .md 文件。文件不会上传。表格、图片、链接和脚注不会转换，双栏版式可能顺序错乱，不支持没有文本层的扫描件。网站展示广告。<br>
   <span>`提供免费方案` · `Web`</span>
 
+- [MyOnlineText Markdown 工具集](https://myonlinetext.top/tools/html-to-markdown/) - 纯浏览器本地运行的 Markdown 转换与辅助工具集，基于 DOMParser 将 HTML 与 CSV 转为 Markdown，并提供可视化 Markdown 表格生成与实时预览；定位轻量文本与 HTML 片段，不处理 PDF/DOCX 二进制文档。<br>
+  <span>`Web` · [CSV 转 Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Markdown 表格生成](https://myonlinetext.top/tools/markdown-table-generator/) · [源码](https://github.com/yhlzluo/myonlinetext)</span>
+
 ### 转成图片
 
 单次制作关注排版预览，批量生成关注 API、部署方式与主题定制。
