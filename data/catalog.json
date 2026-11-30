@@ -6917,6 +6917,53 @@
           "zh": "已核对单文件 MIT HTML/JS 源码（基于浏览器 DecompressionStream 解压 .zip，零外部网络请求）；由作者提交。"
         }
       }
+    },
+    {
+      "id": "myonlinetext-markdown",
+      "name": {
+        "en": "MyOnlineText Markdown Tools",
+        "zh": "MyOnlineText Markdown 工具集"
+      },
+      "url": "https://myonlinetext.top/tools/html-to-markdown/",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.",
+        "zh": "在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [
+        {
+          "url": "https://myonlinetext.top/tools/csv-to-markdown/",
+          "label": {
+            "en": "CSV to Markdown",
+            "zh": "CSV 转 Markdown"
+          }
+        },
+        {
+          "url": "https://myonlinetext.top/tools/markdown-table-generator/",
+          "label": {
+            "en": "Table Generator",
+            "zh": "Markdown 表格生成"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-11-30",
+        "level": "source-review",
+        "sources": [
+          "https://myonlinetext.top/tools/html-to-markdown/",
+          "https://myonlinetext.top/tools/csv-to-markdown/",
+          "https://myonlinetext.top/tools/markdown-table-generator/"
+        ],
+        "note": {
+          "en": "Reviewed the official HTML converter, CSV converter and table generator pages. The HTML converter uses DOMParser. Submitted by the site maintainer. No application test.",
+          "zh": "核对了官方 HTML 转换、CSV 转换和表格生成工具页面。HTML 转换使用 DOMParser。由站点维护者提交，未进行功能实测。"
+        }
+      }
     }
   ]
 }
