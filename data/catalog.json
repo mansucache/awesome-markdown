@@ -6888,8 +6888,8 @@
       "category": "to-markdown",
       "parent": null,
       "description": {
-        "en": "Client-side browser utilities converting HTML and CSV snippets to Markdown via DOMParser, alongside a visual Markdown table generator and live Markdown previewer. Focused on lightweight text/HTML snippets rather than PDF/DOCX binaries.",
-        "zh": "纯浏览器本地运行的 Markdown 转换与辅助工具集，基于 DOMParser 将 HTML 与 CSV 转为 Markdown，并提供可视化 Markdown 表格生成与实时预览；定位轻量文本与 HTML 片段，不处理 PDF/DOCX 二进制文档。"
+        "en": "Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.",
+        "zh": "在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。"
       },
       "tags": [
         "web"
@@ -6908,26 +6908,20 @@
             "en": "Table Generator",
             "zh": "Markdown 表格生成"
           }
-        },
-        {
-          "url": "https://github.com/yhlzluo/myonlinetext",
-          "label": {
-            "en": "Source",
-            "zh": "源码"
-          }
         }
       ],
       "status": "active",
       "review": {
-        "date": "2026-11-28",
-        "level": "metadata",
+        "date": "2026-11-30",
+        "level": "source-review",
         "sources": [
           "https://myonlinetext.top/tools/html-to-markdown/",
-          "https://github.com/yhlzluo/myonlinetext"
+          "https://myonlinetext.top/tools/csv-to-markdown/",
+          "https://myonlinetext.top/tools/markdown-table-generator/"
         ],
         "note": {
-          "en": "Submitted by site maintainer; verified live browser HTML/CSV-to-Markdown tools and static source repository.",
-          "zh": "由站点维护者提交，已核对浏览器端 HTML/CSV 转 Markdown 在线入口与静态源码仓库。"
+          "en": "Reviewed the official HTML converter, CSV converter and table generator pages. The HTML converter uses DOMParser. Submitted by the site maintainer. No application test.",
+          "zh": "核对了官方 HTML 转换、CSV 转换和表格生成工具页面。HTML 转换使用 DOMParser。由站点维护者提交，未进行功能实测。"
         }
       }
     }

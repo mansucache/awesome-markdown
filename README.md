@@ -743,8 +743,8 @@ Choose by input format and execution environment; check headings, tables, images
 - [Best Latest Apps PDF to Markdown](https://bestlatestapps.com/tools/pdf-to-markdown/) - Free browser page that reads a text PDF with pdf.js and writes Markdown: larger lines become # to ### headings, bullet and numbered lines become lists, and close lines are joined into paragraphs, with optional --- page breaks and a .md download. The file is not uploaded. Tables, images, links and footnotes are not converted, two-column layouts can come out in the wrong order, and scanned PDFs without a text layer are not supported. The site shows ads.<br>
   <span>`Free option` · `Web`</span>
 
-- [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Client-side browser utilities converting HTML and CSV snippets to Markdown via DOMParser, alongside a visual Markdown table generator and live Markdown previewer. Focused on lightweight text/HTML snippets rather than PDF/DOCX binaries.<br>
-  <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/) · [Source](https://github.com/yhlzluo/myonlinetext)</span>
+- [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.<br>
+  <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 
 <a id="转成图片"></a>
 
