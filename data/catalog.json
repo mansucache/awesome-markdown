@@ -6011,6 +6011,52 @@
       }
     },
     {
+      "id": "pagetomd",
+      "name": {
+        "en": "PageToMD",
+        "zh": "PageToMD"
+      },
+      "url": "https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "A Microsoft Edge extension that saves the web page open in the browser as clean Markdown, fully locally with no account and no uploads. WeChat Official Account articles (mp.weixin.qq.com) get dedicated handling that keeps headings, images, code blocks and tables and drops the trailing related-articles block. Free for 3 conversions per day; a one-time Pro unlock adds unlimited and batch export. Currently Edge-only; there is no Chrome Web Store or Firefox listing yet.",
+        "zh": "Microsoft Edge 浏览器扩展，将当前打开的网页保存为干净的 Markdown，完全本地运行、无需账号、不上传内容。对微信公众号文章（mp.weixin.qq.com）有专门处理，保留标题、图片、代码块与表格，并去掉文末相关文章区块。免费版每天 3 次转换；一次性付费 Pro 解锁无限次与批量导出。目前仅上架 Edge，尚无 Chrome Web Store 或 Firefox 版本。"
+      },
+      "tags": [
+        "free-tier"
+      ],
+      "links": [
+        {
+          "url": "https://alapha888.github.io/muse-plugins/",
+          "label": {
+            "en": "Website",
+            "zh": "官网"
+          }
+        },
+        {
+          "url": "https://alapha888.github.io/page-to-md-privacy/",
+          "label": {
+            "en": "Privacy policy",
+            "zh": "隐私政策"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-05",
+        "level": "metadata",
+        "sources": [
+          "https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd",
+          "https://alapha888.github.io/page-to-md-privacy/"
+        ],
+        "note": {
+          "en": "Submitted by the author (affiliation disclosed). Store listing and privacy page checked on 2026-12-05; this is a metadata check, not an independent functional test. Unlike hosted WeChat converters such as ReadGZH, conversion runs locally in the browser on the already-open page.",
+          "zh": "由作者本人提交（已披露关联）。2026-12-05 核对商店页与隐私页；此为元数据核验，非独立功能实测。与 ReadGZH 等托管式微信转换服务不同，转换在浏览器本地对已打开的页面完成。"
+        }
+      }
+    },
+    {
       "id": "pdftomarkdown-ai",
       "name": {
         "en": "PDFtoMarkdown.ai",
