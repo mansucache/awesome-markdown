@@ -518,6 +518,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Markdown Nice](https://editor.mdnice.com/) - 浏览器 Markdown 编辑器，可套用主题并将排版后的文章复制到微信公众号。<br>
   <span>`Web`</span>
 
+- [MD 排版助手（MD Publisher）](https://microsoftedge.microsoft.com/addons/detail/md-%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B/ggimifkpgpbnpempalpkmnnlplklgkdi) - Microsoft Edge 浏览器扩展，一份 Markdown 稿件排成三个平台的发布格式：微信公众号图文样式（多套主题与自定义 CSS，复制后粘贴到公众号后台）、知乎与掘金的干净 Markdown 输出。基于上方已收录的开源项目 doocs/md 构建，区别在于打包为浏览器扩展并提供多平台 Tab。文章内容保存在浏览器本地。免费版功能完整、无水印；一次性付费 Pro 解锁多平台打包导出。目前仅上架 Edge。<br>
+  <span>`提供免费方案` · [官网](https://alapha888.github.io/md-publisher-extension/) · [隐私政策](https://alapha888.github.io/md-publisher-extension/privacy.html)</span>
+
 ## 编码与开发工具
 
 ### 编程工具
