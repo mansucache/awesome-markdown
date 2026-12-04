@@ -550,6 +550,9 @@ Check formatting, images and code blocks after pasting into the publishing platf
 - [Markdown Nice](https://editor.mdnice.com/) - A browser Markdown editor that applies themes and copies formatted articles into WeChat Official Accounts.<br>
   <span>`Web`</span>
 
+- [MD Publisher (MD 排版助手)](https://microsoftedge.microsoft.com/addons/detail/md-%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B/ggimifkpgpbnpempalpkmnnlplklgkdi) - A Microsoft Edge extension that formats one Markdown draft for three platforms: WeChat Official Account rich text with themes and custom CSS (copy and paste into the WeChat editor), plus clean Markdown output for Zhihu and Juejin. Built on the open-source doocs/md editor listed above; the difference is the packaged extension form and the multi-platform tabs. Article content stays in the browser locally. The free version is complete with no watermark; a one-time Pro unlock adds multi-platform export bundles. Currently listed on Edge only.<br>
+  <span>`Free option` · [Website](https://alapha888.github.io/md-publisher-extension/) · [Privacy policy](https://alapha888.github.io/md-publisher-extension/privacy.html)</span>
+
 <a id="编码与开发工具"></a>
 
 ## Coding and Development Tools
