@@ -2782,6 +2782,40 @@
       }
     },
     {
+      "id": "knovum",
+      "name": {
+        "en": "Knovum",
+        "zh": "Knovum"
+      },
+      "url": "https://github.com/madebyzan/knovum",
+      "category": "notes-and-knowledge-management",
+      "parent": null,
+      "description": {
+        "en": "Local-first knowledge workspace with a built-in Markdown editor and direct Markdown import and export, keeping notes on one canvas with PDFs, audio and webpages, with on-device transcription and cited answers.",
+        "zh": "本地优先的知识工作区，内置 Markdown 编辑器并支持 Markdown 直接导入导出，笔记与 PDF、音频、网页同处一块无限画布，提供本机转录与带原文引用的问答。"
+      },
+      "tags": [
+        "open-source",
+        "macos",
+        "windows",
+        "free-tier"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-05",
+        "level": "source-review",
+        "sources": [
+          "https://github.com/madebyzan/knovum",
+          "https://github.com/madebyzan/knovum/blob/main/README.md"
+        ],
+        "note": {
+          "en": "README and editor/export source files reviewed for the Markdown editing, import and export paths. MIT license, macOS and Windows installers. Submitted by the author; no application or benchmark test.",
+          "zh": "已核对 README 与编辑器、导出相关源码，确认 Markdown 编辑、导入与导出路径。MIT 许可，提供 macOS 与 Windows 安装包。由作者提交，未进行应用或基准实测。"
+        }
+      }
+    },
+    {
       "id": "novelwriter",
       "name": {
         "en": "novelWriter",
