@@ -319,6 +319,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Plainer](https://plainer.app/) - 提供访客编辑器的浏览器笔记工作区，访客改动保存在当前浏览器。维护者提供了 Markdown 文件导入、编辑后再下载的案例；新建的原生笔记下载为含 Markdown 正文的 .plainer JSON。<br>
   <span>`Web`</span>
 
+- [Knovum](https://github.com/madebyzan/knovum) - 本地优先的知识工作区，内置 Markdown 编辑器并支持 Markdown 直接导入导出，笔记与 PDF、音频、网页同处一块无限画布，提供本机转录与带原文引用的问答。<br>
+  <span>`开源` · `macOS` · `Windows` · `提供免费方案`</span>
+
 ### 长篇写作
 
 重点比较章节组织、大纲、历史版本与最终导出格式。
