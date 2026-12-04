@@ -725,6 +725,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [ReadGZH](https://github.com/sweesama/readgzh) - Converts existing public WeChat Official Account article URLs into text or Markdown through a hosted website, REST API or remote MCP. Service credits apply; cache search is not a full WeChat search, and images are not a complete offline archive.<br>
   <span>`Open source` · `Web` · `API` · [Website](https://readgzh.site/)</span>
 
+- [PageToMD](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd) - A Microsoft Edge extension that saves the web page open in the browser as clean Markdown, fully locally with no account and no uploads. WeChat Official Account articles (mp.weixin.qq.com) get dedicated handling that keeps headings, images, code blocks and tables and drops the trailing related-articles block. Free for 3 conversions per day; a one-time Pro unlock adds unlimited and batch export. Currently Edge-only; there is no Chrome Web Store or Firefox listing yet.<br>
+  <span>`Free option` · [Website](https://alapha888.github.io/muse-plugins/) · [Privacy policy](https://alapha888.github.io/page-to-md-privacy/)</span>
+
 - [PDFtoMarkdown.ai](https://pdftomarkdown.ai/) - A hosted service that converts PDFs to Markdown for Claude, ChatGPT, Obsidian, RAG and agent workflows, with optional OCR for scanned files. Use it in the browser, through a REST API, or from MCP clients with the MIT-licensed @happywp/pdftomarkdown-mcp server. Files are uploaded to the service for conversion. It starts free; larger documents use prepaid pay-per-page credits that do not expire, with no subscription. Check tables and numbers against the source.<br>
   <span>`Free option` · `Web` · `API` · [MCP setup](https://pdftomarkdown.ai/mcp) · [MCP server](https://github.com/happywpco/pdftomarkdown-mcp)</span>
 
