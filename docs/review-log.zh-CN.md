@@ -205,4 +205,5 @@
 | JustMarkdown | 2026-11-27 | 专项来源核对 | 核对官方 PDF 工具页中的默认本地处理、可选托管 OCR、计费与输出限制。由维护者推荐，未实测或复核基准。 | [1](https://justmarkdown.com/pdf-to-markdown) |
 | Best Latest Apps PDF 转 Markdown | 2026-11-26 | 专项来源核对 | 核对了官方工具页面中的浏览器内 pdf.js 转换、标题/列表/段落规则、分页选项、.md 下载以及所述限制（不支持表格、图片、链接、脚注或扫描件）。非开源。由作者提交，未进行应用实测。 | [1](https://bestlatestapps.com/tools/pdf-to-markdown/) |
 | ChatGPT & Claude JSON to Markdown | 2026-11-27 | 专项来源核对 | 已核对单文件 MIT HTML/JS 源码（基于浏览器 DecompressionStream 解压 .zip，零外部网络请求）；由作者提交。 | [1](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown) [2](https://lukaslabs.top/tools/chatgpt-json-to-markdown) |
+| Kunavo ChatGPT 导出转 Markdown | 2026-12-06 | 专项来源核对 | 核对官方工具页面及常见问题中的本地转换、分支选择、大数组处理和 ZIP 限制。文档说明导出会省略工具载荷，并标记不支持的附件；不声称支持 Claude 导出。免费网页工具与付费 Kunavo API 网关分开，不声称该网页应用开源。本次未进行应用实测。由运营者委托并借助 AI 辅助提交。 | [1](https://kunavo.com/tools/chatgpt-export-to-markdown) |
 | MyOnlineText Markdown 工具集 | 2026-11-30 | 专项来源核对 | 核对了官方 HTML 转换、CSV 转换和表格生成工具页面。HTML 转换使用 DOMParser。由站点维护者提交，未进行功能实测。 | [1](https://myonlinetext.top/tools/html-to-markdown/) [2](https://myonlinetext.top/tools/csv-to-markdown/) [3](https://myonlinetext.top/tools/markdown-table-generator/) |
