@@ -329,6 +329,9 @@ Check storage, linking and migration. Markdown typing shortcuts do not mean note
 - [Plainer](https://plainer.app/) - Browser workspace with a guest editor that saves edits in the current browser. The maintainer documents an import-edit-download workflow for Markdown files; new native notes download as .plainer JSON with Markdown content.<br>
   <span>`Web`</span>
 
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace with a built-in Markdown editor and direct Markdown import and export, keeping notes on one canvas with PDFs, audio and webpages, with on-device transcription and cited answers.<br>
+  <span>`Open source` · `macOS` · `Windows` · `Free option`</span>
+
 <a id="长篇写作"></a>
 
 ### Long-form Writing
