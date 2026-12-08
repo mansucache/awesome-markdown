@@ -201,7 +201,7 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
   <span>`macOS`</span>
 
 - [TypeFire Markdown Editor](https://typefire.app/markdown-editor-online) - A free browser editor that formats Markdown in place, with document tabs and autosave in the current browser. Exports Markdown, HTML and Word (.docx), and copies rich text; PDF uses the browser print dialog. No account is required. Download backups, and clear saved documents after using a shared computer.<br>
-  <span>`Free option` · `Web`</span>
+  <span>`Free option` · `Web` · [Live preview with Mermaid](https://markdownlivepreview.app/)</span>
 
 - [Ritemark](https://ritemark.app/en/) - A desktop WYSIWYG editor for local .md files, with a terminal and built-in Claude Code, Codex and OpenCode agents that edit the same files. Supports Mermaid and Word/PDF export; remote images are not embedded in exports. The app is free; AI uses your provider account or API keys, with separate costs, and sends agent-read content to that provider.<br>
   <span>`Open source` · `macOS` · `Windows`</span>
@@ -664,6 +664,9 @@ Identify input and output first. Try representative files before converting a co
 
 - [MySkills Markdown to Word](https://myskills.info/markdown-to-word.html) - Browser tool with English and Chinese interfaces that converts pasted Markdown or .md/.txt files to editable DOCX with heading styles and native Word tables. Conversion runs locally without an account. LaTeX stays as source text, and image files are not embedded.<br>
   <span>`Web` · [Chinese interface](https://myskills.info/guides/ai-answer-to-word.html)</span>
+
+- [Lifevor Markdown to Word](https://lifevor.com/en/tools/markdown-to-word/) - Browser converter that exports Markdown to DOCX with editable LaTeX equations as native Word math (OMML) and selectable styles for Word tables. The official documentation says conversion runs locally. Remote images are not embedded.<br>
+  <span>`Web` · [Chinese interface](https://lifevor.com/zh/tools/markdown-to-word/)</span>
 
   - [Eisvogel](https://github.com/Wandmalfarbe/pandoc-latex-template) - A Pandoc LaTeX template for turning Markdown into consistently typeset PDF or LaTeX reports and handouts.<br>
     <span>`Open source`</span>

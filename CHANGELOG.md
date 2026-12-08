@@ -1,5 +1,10 @@
 # Changelog / 更新记录
 
+## 2026-12-08
+
+- Added Lifevor Markdown to Word to Conversion Tools and linked TypeFire’s companion preview.「转换工具」新增 Lifevor Markdown 转 Word，并在 TypeFire 编辑器条目补充实时预览入口。
+- Documented portable Markdown links in the compatibility guide. 在兼容性指南中补充显式 Markdown 链接的写法。
+
 ## 2026-11-27
 
 - Added ChatGPT & Claude JSON to Markdown to To Markdown. 在「转为 Markdown」新增本地转换工具 ChatGPT & Claude JSON to Markdown。

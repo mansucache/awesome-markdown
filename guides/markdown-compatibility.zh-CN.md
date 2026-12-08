@@ -44,6 +44,8 @@ node --test tests/compatibility.test.mjs
 
 选择解析器时，任务列表这一行尤其有用：支持表格不足以证明支持任务复选框。三种输出都没有解析 Wiki 链接、生成图表或排版公式。`<code>` 上的语言类名可以供后续处理使用，本身不是 SVG 图表。
 
+如果链接需要在不同渲染器中保持可点击，建议显式写成 `[项目主页](https://example.com/)`。裸网址依赖渲染器的自动识别。[一则 PowerShell 兼容性反馈](https://github.com/mansucache/awesome-markdown/issues/66)提到，`网站：https://example.com/` 中紧跟全角冒号的裸网址，经 `ConvertFrom-Markdown` 转换后仍是普通文字。导出 HTML 时，可检查链接是否生成了 `<a href="…">` 元素。
+
 ## 迁移时怎么用
 
 1. 复制一份有代表性的文档，列出它依赖的功能，包括指向其他笔记的链接。
