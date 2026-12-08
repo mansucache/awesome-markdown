@@ -7126,6 +7126,77 @@
       }
     },
     {
+      "id": "keepthread",
+      "name": {
+        "en": "KeepThread",
+        "zh": "KeepThread"
+      },
+      "url": "https://keepthread.jianlanzhiwei.com",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Browser extension that exports live ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi and GLM web chats to local Markdown or an Obsidian folder without uploading conversation data. Normalizes KaTeX/MathML equations outside code blocks and updates continued threads in place by `conversation_id` while keeping user notes, custom YAML frontmatter and `[[backlinks]]`. Direct folder sync requires Chromium's File System Access API (Chrome v1.4.7, Edge v1.4.6); Firefox (v1.4.7) exports `.md`, image-bundled `.zip` or `obsidian://` URIs. Single-thread export and 5 local folder syncs are free; unlimited sync and batch export require a one-time Pro license.",
+        "zh": "浏览器扩展，可将已打开的 ChatGPT、Claude、Gemini、Perplexity、DeepSeek、Grok、Kimi 与 GLM 网页对话在本地导出为 Markdown 或同步至 Obsidian 文件夹，不上传对话内容。转换时在代码块之外规范化 KaTeX/MathML 公式分隔符，并按 `conversation_id` 原位合并续聊内容，保留手写笔记、自定义 YAML 属性与 `[[backlinks]]`。直接读写本地文件夹依赖 Chromium 的 File System Access API（Chrome v1.4.7、Edge v1.4.6）；Firefox（v1.4.7）改为导出 `.md`、含图片的离线 `.zip` 或通过 `obsidian://` URI 写入。单会话导出与前 5 次本地文件夹同步免费，无限次同步与批量导出需一次性购买 Pro 许可。"
+      },
+      "tags": [
+        "free-tier"
+      ],
+      "links": [
+        {
+          "url": "https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf",
+          "label": {
+            "en": "Chrome Web Store",
+            "zh": "Chrome 应用店"
+          }
+        },
+        {
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/keepthread/",
+          "label": {
+            "en": "Firefox Add-ons",
+            "zh": "Firefox 附加组件"
+          }
+        },
+        {
+          "url": "https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani",
+          "label": {
+            "en": "Edge Add-ons",
+            "zh": "Edge 加载项"
+          }
+        },
+        {
+          "url": "https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html",
+          "label": {
+            "en": "AI LaTeX Fixer",
+            "zh": "AI LaTeX 公式修复器"
+          }
+        },
+        {
+          "url": "https://keepthread.jianlanzhiwei.com/privacy.html",
+          "label": {
+            "en": "Privacy policy",
+            "zh": "隐私政策"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-08",
+        "level": "source-review",
+        "sources": [
+          "https://keepthread.jianlanzhiwei.com",
+          "https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf",
+          "https://addons.mozilla.org/en-US/firefox/addon/keepthread/",
+          "https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani",
+          "https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html",
+          "https://keepthread.jianlanzhiwei.com/privacy.html"
+        ],
+        "note": {
+          "en": "Submitted by the author (affiliation disclosed). Checked the official documentation, privacy policy, standalone browser LaTeX converter and public Chrome (v1.4.7), Firefox (v1.4.7) and Microsoft Edge (v1.4.6) store listings on 2026-12-08; recorded as source review rather than an independent third-party benchmark. Unlike bulk JSON archive converters, it operates on live open chat tabs; direct folder sync is Chromium-only, and closed-source commercial licensing applies to unlimited batch sync.",
+          "zh": "由作者本人提交（已披露关联）。2026-12-08 核对了官方文档、隐私政策、独立网页版 LaTeX 公式转换器及 Chrome（v1.4.7）、Firefox（v1.4.7）、Microsoft Edge（v1.4.6）公开商店页面；记为来源核对而非第三方独立基准实测。与离线 JSON 导出包转换工具不同，本扩展作用于已打开的实时对话标签页；本地文件夹直连仅限 Chromium 内核，闭源商业授权适用于无限次与批量同步。"
+        }
+      }
+    },
+    {
       "id": "myonlinetext-markdown",
       "name": {
         "en": "MyOnlineText Markdown Tools",
