@@ -758,6 +758,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [ChatGPT & Claude JSON to Markdown](https://github.com/oneguo-boop/chatgpt-claude-json-to-markdown) - Single-file MIT browser tool that converts ChatGPT export .zip or conversations.json and Claude conversations.json into clean Markdown with optional Obsidian YAML frontmatter, processed locally in the browser without uploading files.<br>
   <span>`Open source` · `Web` · [Try online](https://lukaslabs.top/tools/chatgpt-json-to-markdown)</span>
 
+- [Kunavo ChatGPT export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - Free browser converter for extracted ChatGPT conversation JSON, with conversation and saved-branch selection before Markdown export. Conversation arrays over 512 MiB are read in parts, then exported one conversation at a time; ZIP archives must be extracted first.<br>
+  <span>`Free option` · `Web`</span>
+
 - [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.<br>
   <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 

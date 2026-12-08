@@ -7095,6 +7095,37 @@
       }
     },
     {
+      "id": "kunavo-chatgpt-export-to-markdown",
+      "name": {
+        "en": "Kunavo ChatGPT export to Markdown",
+        "zh": "Kunavo ChatGPT 导出转 Markdown"
+      },
+      "url": "https://kunavo.com/tools/chatgpt-export-to-markdown",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Free browser converter for extracted ChatGPT conversation JSON, with conversation and saved-branch selection before Markdown export. Conversation arrays over 512 MiB are read in parts, then exported one conversation at a time; ZIP archives must be extracted first.",
+        "zh": "免费的浏览器工具，将解压后的 ChatGPT 对话 JSON 转为 Markdown，可先选择对话及已保存的分支。超过 512 MiB 的对话数组按块读取，再逐个导出所选对话；ZIP 压缩包需先自行解压。"
+      },
+      "tags": [
+        "free-tier",
+        "web"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-06",
+        "level": "source-review",
+        "sources": [
+          "https://kunavo.com/tools/chatgpt-export-to-markdown"
+        ],
+        "note": {
+          "en": "Reviewed the official tool page and FAQ for local conversion, branch selection, large-array handling and ZIP limitations. The documented export omits tool payloads and marks unsupported attachments; no Claude-export support is claimed. Free tool access is separate from the paid Kunavo API gateway. No open-source license is claimed for this web application. No application test in this review. Submitted on behalf of the operator with AI assistance.",
+          "zh": "核对官方工具页面及常见问题中的本地转换、分支选择、大数组处理和 ZIP 限制。文档说明导出会省略工具载荷，并标记不支持的附件；不声称支持 Claude 导出。免费网页工具与付费 Kunavo API 网关分开，不声称该网页应用开源。本次未进行应用实测。由运营者委托并借助 AI 辅助提交。"
+        }
+      }
+    },
+    {
       "id": "myonlinetext-markdown",
       "name": {
         "en": "MyOnlineText Markdown Tools",
