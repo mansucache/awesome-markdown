@@ -44,6 +44,8 @@ No plugins or application processing are installed in these renderers. markdown-
 
 The task-list difference matters when choosing a renderer: table support alone does not establish task-list support. None of these outputs resolves the wiki link, generates a diagram, or typesets the equation. A language class on `<code>` is metadata for further processing, not an SVG diagram.
 
+For links that must remain clickable across renderers, use an explicit Markdown link such as `[Project page](https://example.com/)`. Bare URLs rely on automatic link detection. In [a PowerShell compatibility report](https://github.com/mansucache/awesome-markdown/issues/66), a bare URL immediately after a full-width colon, as in `Website：https://example.com/`, stayed plain text in HTML from `ConvertFrom-Markdown`. If you export to HTML, check for an `<a href="…">` element.
+
 ## Use the result when migrating
 
 1. Copy a representative document and list the features it depends on, including links to other notes.

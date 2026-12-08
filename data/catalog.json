@@ -1386,21 +1386,31 @@
         "free-tier",
         "web"
       ],
-      "links": [],
+      "links": [
+        {
+          "url": "https://markdownlivepreview.app/",
+          "label": {
+            "en": "Live preview with Mermaid",
+            "zh": "支持 Mermaid 的实时预览"
+          }
+        }
+      ],
       "status": "active",
       "review": {
-        "date": "2026-10-28",
+        "date": "2026-12-08",
         "level": "source-review",
         "sources": [
           "https://typefire.app/markdown-editor-online",
           "https://typefire.app/markdown-to-pdf",
           "https://github.com/mansucache/awesome-markdown/issues/21",
           "https://typefire.app/markdown-converter",
-          "https://typefire.app/markdown-to-word"
+          "https://typefire.app/markdown-to-word",
+          "https://markdownlivepreview.app/",
+          "https://github.com/mansucache/awesome-markdown/issues/70"
         ],
         "note": {
-          "en": "Reviewed official editor and PDF pages for in-place formatting, tabs, browser-local saving, no-account access, file exports and clearing saved documents. The submitted typefire.ai URL redirects to typefire.app. Submitted by the developer; no application test. Network isolation, unsupported syntax and closed-source claims were not independently established and are not presented as verified guarantees. Rechecked the official conversion pages for rich-text paste to Markdown, DOCX export and rich-text copying.",
-          "zh": "核对官方编辑器及 PDF 页面中的原位格式呈现、标签、浏览器内保存、免账号访问、导出与清除文档说明。提交的 typefire.ai 链接跳转至 typefire.app。由开发者推荐，未进行应用实测；未独立确认网络隔离、不支持的语法及闭源声明，因此未作为已核验保证写入介绍。 已补充核对官方转换页的富文本粘贴转 Markdown、DOCX 导出及富文本复制说明。"
+          "en": "Reviewed official editor and PDF pages for in-place formatting, tabs, browser-local saving, no-account access, file exports and clearing saved documents. The submitted typefire.ai URL redirects to typefire.app. Submitted by the developer; no application test. Network isolation, unsupported syntax and closed-source claims were not independently established and are not presented as verified guarantees. Rechecked the official conversion pages for rich-text paste to Markdown, DOCX export and rich-text copying. Also checked the team’s companion live-preview page for Mermaid rendering.",
+          "zh": "核对官方编辑器及 PDF 页面中的原位格式呈现、标签、浏览器内保存、免账号访问、导出与清除文档说明。提交的 typefire.ai 链接跳转至 typefire.app。由开发者推荐，未进行应用实测；未独立确认网络隔离、不支持的语法及闭源声明，因此未作为已核验保证写入介绍。 已补充核对官方转换页的富文本粘贴转 Markdown、DOCX 导出及富文本复制说明。 另核对了同一团队的实时预览页面及其 Mermaid 渲染说明。"
         }
       }
     },
@@ -5389,6 +5399,46 @@
         "note": {
           "en": "Reviewed both official interfaces and inspected the published DOCX sample for native Word tables and heading styles. Merged cells and complex HTML are unsupported. The update was submitted by a project affiliate. Live export and Word/WPS rendering were not tested.",
           "zh": "核对了官方中英文界面，并检查公开 DOCX 示例中的原生 Word 表格和标题样式。不支持合并单元格或复杂 HTML。由项目相关方提交更新，未现场导出或实测 Word/WPS 排版。"
+        }
+      }
+    },
+    {
+      "id": "lifevor-markdown-to-word",
+      "name": {
+        "en": "Lifevor Markdown to Word",
+        "zh": "Lifevor Markdown 转 Word"
+      },
+      "url": "https://lifevor.com/en/tools/markdown-to-word/",
+      "category": "conversion-tools",
+      "parent": null,
+      "description": {
+        "en": "Browser converter that exports Markdown to DOCX with editable LaTeX equations as native Word math (OMML) and selectable styles for Word tables. The official documentation says conversion runs locally. Remote images are not embedded.",
+        "zh": "在浏览器中将 Markdown 导出为 DOCX，将 LaTeX 公式转换为可编辑的 Word 原生公式（OMML），并可选择 Word 表格样式。官方说明转换在浏览器本地完成，远程图片不会嵌入。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [
+        {
+          "url": "https://lifevor.com/zh/tools/markdown-to-word/",
+          "label": {
+            "en": "Chinese interface",
+            "zh": "中文界面"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-08",
+        "level": "source-review",
+        "sources": [
+          "https://lifevor.com/en/tools/markdown-to-word/",
+          "https://lifevor.com/zh/tools/markdown-to-word/",
+          "https://github.com/mansucache/awesome-markdown/issues/72"
+        ],
+        "note": {
+          "en": "Checked the official tool pages for OMML equations, table styles, local processing and remote-image limits. No live export or Word rendering test.",
+          "zh": "核对了官方工具页面的 OMML 公式、表格样式、本地转换及远程图片限制说明。未实测导出或 Word 排版。"
         }
       }
     },

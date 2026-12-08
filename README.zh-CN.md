@@ -193,7 +193,7 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
   <span>`macOS`</span>
 
 - [TypeFire Markdown Editor](https://typefire.app/markdown-editor-online) - 免费的浏览器 Markdown 编辑器，输入时直接呈现格式，支持多文档标签和当前浏览器内自动保存。可导出 Markdown、HTML、Word（.docx）及复制富文本，PDF 通过浏览器打印对话框生成，无需账号。建议下载备份，在共用电脑上使用后清除已保存文档。<br>
-  <span>`提供免费方案` · `Web`</span>
+  <span>`提供免费方案` · `Web` · [支持 Mermaid 的实时预览](https://markdownlivepreview.app/)</span>
 
 - [Ritemark](https://ritemark.app/en/) - 面向本地 .md 文件的桌面所见即所得编辑器，提供终端和内置的 Claude Code、Codex、OpenCode 代理，可编辑同一批文件。支持 Mermaid 与 Word、PDF 导出，导出不嵌入远程图片。应用免费；AI 需自备服务商账号或 API 密钥，费用另计，代理读取的内容会发送给对应服务商。<br>
   <span>`开源` · `macOS` · `Windows`</span>
@@ -622,6 +622,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 
 - [MySkills Markdown 转 Word](https://myskills.info/markdown-to-word.html) - 提供中英文界面，可粘贴 Markdown 或导入 .md/.txt 文件，在浏览器本地生成带标题样式和原生 Word 表格的可编辑 DOCX，无需登录。LaTeX 保留源码，图片仅保留说明或链接。<br>
   <span>`Web` · [中文界面](https://myskills.info/guides/ai-answer-to-word.html)</span>
+
+- [Lifevor Markdown 转 Word](https://lifevor.com/en/tools/markdown-to-word/) - 在浏览器中将 Markdown 导出为 DOCX，将 LaTeX 公式转换为可编辑的 Word 原生公式（OMML），并可选择 Word 表格样式。官方说明转换在浏览器本地完成，远程图片不会嵌入。<br>
+  <span>`Web` · [中文界面](https://lifevor.com/zh/tools/markdown-to-word/)</span>
 
   - [Eisvogel](https://github.com/Wandmalfarbe/pandoc-latex-template) - 用于 Pandoc 的 LaTeX 模板，将 Markdown 输出为 PDF 或 LaTeX，适合需要统一文档版式的报告与手册。<br>
     <span>`开源`</span>
