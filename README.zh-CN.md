@@ -717,6 +717,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Kunavo ChatGPT 导出转 Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - 免费的浏览器工具，将解压后的 ChatGPT 对话 JSON 转为 Markdown，可先选择对话及已保存的分支。超过 512 MiB 的对话数组按块读取，再逐个导出所选对话；ZIP 压缩包需先自行解压。<br>
   <span>`提供免费方案` · `Web`</span>
 
+- [KeepThread](https://keepthread.jianlanzhiwei.com) - 浏览器扩展，可将已打开的 ChatGPT、Claude、Gemini、Perplexity、DeepSeek、Grok、Kimi 与 GLM 网页对话在本地导出为 Markdown 或同步至 Obsidian 文件夹，不上传对话内容。转换时在代码块之外规范化 KaTeX/MathML 公式分隔符，并按 `conversation_id` 原位合并续聊内容，保留手写笔记、自定义 YAML 属性与 `[[backlinks]]`。直接读写本地文件夹依赖 Chromium 的 File System Access API（Chrome v1.4.7、Edge v1.4.6）；Firefox（v1.4.7）改为导出 `.md`、含图片的离线 `.zip` 或通过 `obsidian://` URI 写入。单会话导出与前 5 次本地文件夹同步免费，无限次同步与批量导出需一次性购买 Pro 许可。<br>
+  <span>`提供免费方案` · [Chrome 应用店](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf) · [Firefox 附加组件](https://addons.mozilla.org/en-US/firefox/addon/keepthread/) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani) · [AI LaTeX 公式修复器](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) · [隐私政策](https://keepthread.jianlanzhiwei.com/privacy.html)</span>
+
 - [MyOnlineText Markdown 工具集](https://myonlinetext.top/tools/html-to-markdown/) - 在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。<br>
   <span>`Web` · [CSV 转 Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Markdown 表格生成](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 
