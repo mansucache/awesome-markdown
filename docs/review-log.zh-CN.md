@@ -133,6 +133,7 @@
 | LapisCV | 2026-09-08 | 基础来源检查 | 已检查官方页面或仓库元数据，未进行应用功能实测。 | [1](https://github.com/BingyanStudio/LapisCV) |
 | WeChat Markdown Editor(md) | 2026-09-08 | 基础来源检查 | 已检查官方页面或仓库元数据，未进行应用功能实测。 | [1](https://github.com/doocs/md) |
 | Markdown Nice | 2026-09-08 | 专项来源核对 | 官方产品页确认 Markdown 写作、主题与复制粘贴到公众号的流程；未进行发布或应用实测。 | [1](https://product.mdnice.com/) |
+| MD 排版助手（MD Publisher） | 2026-12-05 | 基础来源检查 | 由作者本人提交（已披露关联）。2026-12-05 核对商店页与官网；此为元数据核验，非独立功能实测。基于 doocs/md（WTFPL）构建，该项目已在本节以 WeChat Markdown Editor (md) 收录；本条目因扩展形态与知乎/掘金 Tab 单独列出。 | [1](https://microsoftedge.microsoft.com/addons/detail/md-%E6%8E%92%E7%89%88%E5%8A%A9%E6%89%8B/ggimifkpgpbnpempalpkmnnlplklgkdi) [2](https://alapha888.github.io/md-publisher-extension/) |
 | VS Code | 2026-09-08 | 专项来源核对 | 已就所述能力或修正核对列出的来源，未进行应用功能实测。 | [1](https://github.com/microsoft/vscode) |
 | Foam | 2026-09-08 | 基础来源检查 | 已检查官方页面或仓库元数据，未进行应用功能实测。 | [1](https://github.com/foambubble/foam) |
 | Markdown All in One | 2026-09-08 | 专项来源核对 | 已就所述能力或修正核对列出的来源，未进行应用功能实测。 | [1](https://github.com/yzhang-gh/vscode-markdown) |
