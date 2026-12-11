@@ -764,6 +764,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.<br>
   <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 
+- [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - An Apify-hosted tool that converts PDF, DOCX, PPTX, XLSX and CSV files to Markdown, JSON tables and RAG chunks that keep their page, slide or sheet number. It detects PDF headings, reads two-column pages in order, runs OCR on scanned PDF pages, and includes PowerPoint speaker notes and chart data. Files are processed on Apify; charges apply per converted document, extra page and OCR page. Unruled PDF tables and tables on scanned pages stay as text, and OCR has been tested on Latin-script text only.<br>
+  <span>`Web` · `API` · [Code examples](https://github.com/Donrulezz/apify-document-to-markdown)</span>
+
 <a id="转成图片"></a>
 
 ### Image Generation

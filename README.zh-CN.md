@@ -720,6 +720,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [MyOnlineText Markdown 工具集](https://myonlinetext.top/tools/html-to-markdown/) - 在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。<br>
   <span>`Web` · [CSV 转 Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Markdown 表格生成](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 
+- [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - 在 Apify 上将 PDF、DOCX、PPTX、XLSX 和 CSV 文件转为 Markdown、JSON 表格及 RAG 分块，并保留所在页码、幻灯片或工作表。可识别 PDF 标题、按栏读取双栏页面、对 PDF 扫描页进行 OCR，并提取 PowerPoint 演讲者备注和图表数据。文件由 Apify 处理，按转换文档、额外页数和 OCR 页数收费。无网格线的 PDF 表格及扫描页中的表格保留为文本；OCR 目前仅用拉丁字母文本测试过。<br>
+  <span>`Web` · `API` · [代码示例](https://github.com/Donrulezz/apify-document-to-markdown)</span>
+
 ### 转成图片
 
 单次制作关注排版预览，批量生成关注 API、部署方式与主题定制。
