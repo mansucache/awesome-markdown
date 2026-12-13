@@ -215,6 +215,9 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [MDA (Markdown Workbench)](https://github.com/ShuiYunYueKeeper/mda-l2) - Local editor with in-preview editing and paragraph or selection annotations stored in the Markdown file as link reference definitions. Exports to Word, PDF and WeChat. Windows x64 builds are available; macOS and Linux require building or running from source.<br>
   <span>`Open source` · `Windows` · `CLI`</span>
 
+- [Markio](https://markio.korchasa.dev/) - Read local Markdown files on macOS 14 or later and compare two rendered revisions side by side, including diagrams and formulas. This read-only viewer reloads saved changes and exports PDF. One-time purchase.<br>
+  <span>`macOS`</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management
@@ -457,6 +460,9 @@ Prioritize capture and task management, and check Markdown export if migration m
 - [BrewPage](https://brewpage.app/) - Hosted service for publishing Markdown as a shareable web page through a browser editor, REST API or MCP. No account required; pages expire after at most 30 days without a profile or 90 with one, with a 5 MB page limit. Mermaid, math and some other Markdown extensions are not rendered.<br>
   <span>`Web`</span>
 
+- [Handoff](https://handoff.host/) - Upload a Markdown file to publish a hosted page. Reuse its slug to update the same link and keep earlier versions at separate URLs. The free plan allows five files and 2 MB per page.<br>
+  <span>`Web` · `API` · `Free option`</span>
+
 <a id="静态网站"></a>
 
 ### Static Site Generators
@@ -596,6 +602,9 @@ Standalone development environments and extensions are listed separately. Start 
 - [Jupyter](https://github.com/jupyter/jupyter) - Combines executable code, Markdown cells, math and visualizations in interactive notebooks for analysis, research and teaching.<br>
   <span>`Open source` · `Cross-platform`</span>
 
+  - [Quoll](https://github.com/mtskf/quoll) - Edit and preview Markdown in one VS Code tab. Move the caret into formatted text to reveal its markup and away to render it again.<br>
+    <span>`Open source` · `VS Code extension`</span>
+
 <a id="代码片段管理"></a>
 
 ### Code Snippet Management
@@ -658,6 +667,8 @@ Identify the needed layer: editing interface, parsing and conversion, or renderi
 
 - [Streamdown](https://github.com/vercel/streamdown) - Renders streaming Markdown for React-based AI interfaces, including unfinished blocks. Configure optional code, math and diagram plugins for the features you need.<br>
   <span>`React` · [Website](https://streamdown.ai/)</span>
+
+- [polymark-core](https://crates.io/crates/polymark-core) - Rust library for converting Markdown, HTML, plain text and rich clipboard fragments locally. Returns a count of each kind of content lost during conversion.
 
 <a id="转换工具"></a>
 
@@ -761,8 +772,14 @@ Choose by input format and execution environment; check headings, tables, images
 - [Kunavo ChatGPT export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - Free browser converter for extracted ChatGPT conversation JSON, with conversation and saved-branch selection before Markdown export. Conversation arrays over 512 MiB are read in parts, then exported one conversation at a time; ZIP archives must be extracted first.<br>
   <span>`Free option` · `Web`</span>
 
+- [KeepThread](https://keepthread.jianlanzhiwei.com) - Export open AI conversations from ChatGPT, Claude and other services to Markdown. Chromium browsers can sync updates to a local Obsidian folder. Firefox offers file export or Obsidian links instead. Single chats and five folder syncs are free. Batch export and unlimited sync require Pro.<br>
+  <span>`Free option` · [Chrome Web Store](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keepthread/) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani) · [AI LaTeX Fixer](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) · [Privacy policy](https://keepthread.jianlanzhiwei.com/privacy.html)</span>
+
 - [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.<br>
   <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/)</span>
+
+- [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - An Apify-hosted tool that converts PDF, DOCX, PPTX, XLSX and CSV files to Markdown, JSON tables and RAG chunks that keep their page, slide or sheet number. It detects PDF headings, reads two-column pages in order, runs OCR on scanned PDF pages, and includes PowerPoint speaker notes and chart data. Files are processed on Apify; charges apply per converted document, extra page and OCR page. Unruled PDF tables and tables on scanned pages stay as text, and OCR has been tested on Latin-script text only.<br>
+  <span>`Web` · `API` · [Code examples](https://github.com/Donrulezz/apify-document-to-markdown)</span>
 
 <a id="转成图片"></a>
 
@@ -848,6 +865,9 @@ These tools need renderer integration; a language-tagged code fence alone does n
 
 - [Mermaid](https://github.com/mermaid-js/mermaid) - Generates flowcharts, sequence diagrams and other diagrams from text. Markdown hosts must integrate Mermaid to render its code fences as graphics.<br>
   <span>`Open source` · `JavaScript` · [Website](https://mermaid.js.org/)</span>
+
+- [RouteDiff for Mermaid](https://github.com/gal111111/mermaid-route-diff) - Compare Mermaid flowcharts in two Markdown files to find steps a new route can skip. Copy a Markdown review with an example path. Keep node IDs stable across revisions.<br>
+  <span>`Open source` · `Web`</span>
 
 <a id="学习资源"></a>
 

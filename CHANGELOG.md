@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-11
+
+- Added Document to Markdown & JSON to To Markdown, with its hosted processing, charges and OCR limits.「转为 Markdown」新增 Document to Markdown & JSON，注明托管处理、收费方式与 OCR 限制。
+
 ## 2026-12-08
 
 - Added Lifevor Markdown to Word to Conversion Tools and linked TypeFire’s companion preview.「转换工具」新增 Lifevor Markdown 转 Word，并在 TypeFire 编辑器条目补充实时预览入口。

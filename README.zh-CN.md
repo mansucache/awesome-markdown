@@ -207,6 +207,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [MDA（Markdown 工作台）](https://github.com/ShuiYunYueKeeper/mda-l2) - 可在预览中直接编辑的本地工作台，用链接引用定义将段落或选区批注写入 Markdown 文件，便于随文件交接和通过 Git 跟踪。支持导出 Word、PDF 和公众号格式。提供 Windows x64 安装包，macOS 和 Linux 需从源码运行或构建。<br>
   <span>`开源` · `Windows` · `CLI`</span>
 
+- [Markio](https://markio.korchasa.dev/) - 在 macOS 14 及以上版本只读查看本地 Markdown 文件，可并排比较两版文档，图表和公式也按渲染后的效果显示。文件保存后自动刷新，支持导出 PDF。应用需一次性购买。<br>
+  <span>`macOS`</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。
@@ -433,6 +436,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [BrewPage](https://brewpage.app/) - 通过浏览器编辑器、REST API 或 MCP，将 Markdown 发布为可分享网页的托管服务，无需账号。无个人资料时页面最多保留 30 天，关联个人资料后最多 90 天，单页上限 5 MB；不渲染 Mermaid、数学公式等部分扩展语法。<br>
   <span>`Web`</span>
 
+- [Handoff](https://handoff.host/) - 上传 Markdown 文件即可发布为托管网页。沿用同一网址标识再次上传，分享链接保持不变，旧版本仍能单独访问。免费方案限 5 个文件，每页最多 2 MB。<br>
+  <span>`Web` · `API` · `提供免费方案`</span>
+
 ### 静态网站
 
 本节包含静态构建工具与浏览器动态加载工具。按构建环境、主题需求和交互能力选择。
@@ -560,6 +566,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Jupyter](https://github.com/jupyter/jupyter) - 在交互式文档中组合代码、Markdown、LaTeX 公式和可视化结果，适合数据探索、研究记录与代码教学。<br>
   <span>`开源` · `跨平台`</span>
 
+  - [Quoll](https://github.com/mtskf/quoll) - 在 VS Code 同一标签页内编辑和预览 Markdown。光标移入带格式的文字时显示语法标记，移开后恢复渲染。<br>
+    <span>`开源` · `VS Code 扩展`</span>
+
 ### 代码片段管理
 
 比较存储位置、分类方式以及代码与说明文字能否共同维护。
@@ -618,6 +627,8 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 
 - [Streamdown](https://github.com/vercel/streamdown) - 为 React AI 界面渲染流式 Markdown，处理尚未闭合的内容块；代码、公式与图表等能力按需配置插件。<br>
   <span>`React` · [官网](https://streamdown.ai/)</span>
+
+- [polymark-core](https://crates.io/crates/polymark-core) - 在本地转换 Markdown、HTML、纯文本和剪贴板富文本的 Rust 库。转换结果会列出丢失的内容类型和各自的数量。<!-- -->
 
 ## 转换工具
 
@@ -717,8 +728,14 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Kunavo ChatGPT 导出转 Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - 免费的浏览器工具，将解压后的 ChatGPT 对话 JSON 转为 Markdown，可先选择对话及已保存的分支。超过 512 MiB 的对话数组按块读取，再逐个导出所选对话；ZIP 压缩包需先自行解压。<br>
   <span>`提供免费方案` · `Web`</span>
 
+- [KeepThread](https://keepthread.jianlanzhiwei.com) - 将 ChatGPT、Claude 等网页中打开的对话导出为 Markdown。在 Chromium 浏览器中，可将后续对话同步到本地 Obsidian 文件夹。Firefox 支持导出文件或通过链接写入 Obsidian。单条对话导出和前 5 次文件夹同步免费，批量导出和不限次数同步需购买 Pro。<br>
+  <span>`提供免费方案` · [Chrome 应用店](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf) · [Firefox 附加组件](https://addons.mozilla.org/en-US/firefox/addon/keepthread/) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani) · [AI LaTeX 公式修复器](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) · [隐私政策](https://keepthread.jianlanzhiwei.com/privacy.html)</span>
+
 - [MyOnlineText Markdown 工具集](https://myonlinetext.top/tools/html-to-markdown/) - 在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。<br>
   <span>`Web` · [CSV 转 Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Markdown 表格生成](https://myonlinetext.top/tools/markdown-table-generator/)</span>
+
+- [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - 在 Apify 上将 PDF、DOCX、PPTX、XLSX 和 CSV 转成 Markdown、JSON 表格和供检索增强生成（RAG）使用的文本块，保留页码、幻灯片编号或工作表名。可识别 PDF 标题，按栏读取双栏页面，对扫描页做文字识别（OCR），也能提取 PowerPoint 演讲者备注和图表数据。按文档数、额外页数和 OCR 页数计费。PDF 中没有边框的表格和扫描页中的表格只输出文本。OCR 仅用拉丁字母文本测试过。<br>
+  <span>`Web` · `API` · [代码示例](https://github.com/Donrulezz/apify-document-to-markdown)</span>
 
 ### 转成图片
 
@@ -792,6 +809,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 
 - [Mermaid](https://github.com/mermaid-js/mermaid) - 通过文本生成流程图、时序图等图表；Markdown 所在工具需接入 Mermaid，才能把代码围栏渲染成图形。<br>
   <span>`开源` · `JavaScript` · [官网](https://mermaid.js.org/)</span>
+
+- [RouteDiff for Mermaid](https://github.com/gal111111/mermaid-route-diff) - 比较两份 Markdown 文件里的 Mermaid 流程图，找出新增路径能绕过的步骤，并复制带有示例路径的 Markdown 审查报告。两版图中的同一节点应沿用相同 ID。<br>
+  <span>`开源` · `Web`</span>
 
 <a id="books"></a>
 <a id="书籍"></a>
