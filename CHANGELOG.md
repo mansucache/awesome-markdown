@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-14
+
+- Added Momo (momowrite.com), a native macOS Markdown editor and reader for AI coding folders, to Markdown Editors and Readers. 在「Markdown 编辑器与阅读器」新增 Momo（momowrite.com），一款面向 AI 编程文件夹的原生 macOS Markdown 编辑器与阅读器。
+
 ## 2026-12-11
 
 - Added Document to Markdown & JSON to To Markdown, with its hosted processing, charges and OCR limits.「转为 Markdown」新增 Document to Markdown & JSON，注明托管处理、收费方式与 OCR 限制。

@@ -210,6 +210,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Markio](https://markio.korchasa.dev/) - 在 macOS 14 及以上版本只读查看本地 Markdown 文件，可并排比较两版文档，图表和公式也按渲染后的效果显示。文件保存后自动刷新，支持导出 PDF。应用需一次性购买。<br>
   <span>`macOS`</span>
 
+- [Momo（momowrite.com）](https://momowrite.com) - 原生 macOS Markdown 编辑器与阅读器（Swift 与 AppKit，Apple Silicon，macOS 14 及以上），面向 Claude Code、Codex、Cursor 等 AI 编程工具工作的文件夹。可打开整个文件夹，渲染 GFM 表格、GitHub 提示块、Mermaid 图表和 KaTeX 公式，文件以纯 .md 保存在磁盘上。选中一段文字即可添加行内批注，并通过本地 MCP 服务器交给 Claude Code 或 Codex。7 天完整试用后需一次性购买许可；试用结束后阅读和导出仍免费。<br>
+  <span>`macOS` · [下载 macOS 版本](https://github.com/zhangtuansia/momo-releases/releases)</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。

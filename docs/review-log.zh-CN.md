@@ -218,3 +218,4 @@
 | Handoff | 2026-12-13 | 专项来源核对 | 核对了开发文档和价格页中的上传方式、版本链接与免费额度。由维护者自荐，未做功能实测。 | [1](https://handoff.host/) [2](https://handoff.host/for/developers/) [3](https://handoff.host/pricing/) |
 | Quoll | 2026-12-13 | 专项来源核对 | 核对了项目说明中的行内编辑方式和 MIT 许可。由维护者自荐，未做功能实测。 | [1](https://github.com/mtskf/quoll) |
 | RouteDiff for Mermaid | 2026-12-13 | 专项来源核对 | 核对了项目说明中的路径比较、节点 ID 要求和 Markdown 报告。由维护者自荐，未做功能实测。 | [1](https://github.com/gal111111/mermaid-route-diff) |
+| Momo（momowrite.com） | 2026-12-14 | 专项来源核对 | 核对官网首页、llms.txt 和隐私政策中的原生 Markdown 阅读与编辑、打开文件夹、GFM/Mermaid/KaTeX 渲染、通过本地 MCP 把行内批注交给 Claude Code 和 Codex、Apple Silicon 与 macOS 14 及以上要求，以及试用和价格条款，未进行应用实测。由产品开发者提交。公开的 GitHub 仓库只存放已签名的发布版本，因此未标注开源。 | [1](https://momowrite.com/) [2](https://momowrite.com/llms.txt) [3](https://momowrite.com/privacy) |

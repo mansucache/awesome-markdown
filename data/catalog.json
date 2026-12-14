@@ -7438,6 +7438,46 @@
           "zh": "核对了项目说明中的路径比较、节点 ID 要求和 Markdown 报告。由维护者自荐，未做功能实测。"
         }
       }
+    },
+    {
+      "id": "momo",
+      "name": {
+        "en": "Momo (momowrite.com)",
+        "zh": "Momo（momowrite.com）"
+      },
+      "url": "https://momowrite.com",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "A native macOS Markdown editor and reader (Swift and AppKit, Apple Silicon, macOS 14 or later) for folders that AI coding tools such as Claude Code, Codex and Cursor work in. It opens a whole folder, renders GFM tables, GitHub alerts, Mermaid diagrams and KaTeX math, and keeps files as plain .md on disk. You can select a passage, add an inline comment and hand it to Claude Code or Codex through a local MCP server. Paid one-time license after a 7-day full trial; reading and exporting stay free after the trial.",
+        "zh": "原生 macOS Markdown 编辑器与阅读器（Swift 与 AppKit，Apple Silicon，macOS 14 及以上），面向 Claude Code、Codex、Cursor 等 AI 编程工具工作的文件夹。可打开整个文件夹，渲染 GFM 表格、GitHub 提示块、Mermaid 图表和 KaTeX 公式，文件以纯 .md 保存在磁盘上。选中一段文字即可添加行内批注，并通过本地 MCP 服务器交给 Claude Code 或 Codex。7 天完整试用后需一次性购买许可；试用结束后阅读和导出仍免费。"
+      },
+      "tags": [
+        "macos"
+      ],
+      "links": [
+        {
+          "url": "https://github.com/zhangtuansia/momo-releases/releases",
+          "label": {
+            "en": "Download for macOS",
+            "zh": "下载 macOS 版本"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-14",
+        "level": "source-review",
+        "sources": [
+          "https://momowrite.com/",
+          "https://momowrite.com/llms.txt",
+          "https://momowrite.com/privacy"
+        ],
+        "note": {
+          "en": "Reviewed the official homepage, llms.txt and privacy policy for native Markdown reading and editing, folder opening, GFM/Mermaid/KaTeX rendering, inline comments handed to Claude Code and Codex over local MCP, Apple Silicon and macOS 14+ requirements, and trial and pricing terms; no application test. Submitted by the product's developer. The public GitHub repository hosts signed release builds only, so the app is not tagged open source.",
+          "zh": "核对官网首页、llms.txt 和隐私政策中的原生 Markdown 阅读与编辑、打开文件夹、GFM/Mermaid/KaTeX 渲染、通过本地 MCP 把行内批注交给 Claude Code 和 Codex、Apple Silicon 与 macOS 14 及以上要求，以及试用和价格条款，未进行应用实测。由产品开发者提交。公开的 GitHub 仓库只存放已签名的发布版本，因此未标注开源。"
+        }
+      }
     }
   ]
 }

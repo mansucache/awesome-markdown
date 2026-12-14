@@ -218,6 +218,9 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [Markio](https://markio.korchasa.dev/) - Read local Markdown files on macOS 14 or later and compare two rendered revisions side by side, including diagrams and formulas. This read-only viewer reloads saved changes and exports PDF. One-time purchase.<br>
   <span>`macOS`</span>
 
+- [Momo (momowrite.com)](https://momowrite.com) - A native macOS Markdown editor and reader (Swift and AppKit, Apple Silicon, macOS 14 or later) for folders that AI coding tools such as Claude Code, Codex and Cursor work in. It opens a whole folder, renders GFM tables, GitHub alerts, Mermaid diagrams and KaTeX math, and keeps files as plain .md on disk. You can select a passage, add an inline comment and hand it to Claude Code or Codex through a local MCP server. Paid one-time license after a 7-day full trial; reading and exporting stay free after the trial.<br>
+  <span>`macOS` · [Download for macOS](https://github.com/zhangtuansia/momo-releases/releases)</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management
