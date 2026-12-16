@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- Added EazyReader, a free Markdown reader for Mac and PC with Reading Rooms.「Markdown 编辑器与阅读器」新增 EazyReader，一款面向 Mac 和 PC 的免费 Markdown 阅读器，支持阅读室。
 - Added Momo for sending inline comments to coding agents and Textida for navigating long documents.「Markdown 编辑器与阅读器」新增 Momo 和 Textida，分别适合将文中批注交给编程助手和阅读长文档。
 - Added Web2MD for converting pages from an active Chrome session and BranchPaper for exporting a PDF with an SVG outline. 新增 Web2MD 和 BranchPaper，可分别将当前 Chrome 会话中的网页转为 Markdown、将文档导出为 PDF 并附上 SVG 大纲图。
 
