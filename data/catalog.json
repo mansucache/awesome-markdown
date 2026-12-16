@@ -7438,6 +7438,144 @@
           "zh": "核对了项目说明中的路径比较、节点 ID 要求和 Markdown 报告。由维护者自荐，未做功能实测。"
         }
       }
+    },
+    {
+      "id": "momo",
+      "name": {
+        "en": "Momo (momowrite.com)",
+        "zh": "Momo（momowrite.com）"
+      },
+      "url": "https://momowrite.com",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "Select a passage in a local Markdown file, leave a comment and send it to Claude Code or Codex over a local MCP server. Review edits in the same file. Requires Apple Silicon and macOS 14 or later. After the seven-day trial, reading and export stay free. Editing and comments require a one-time purchase.",
+        "zh": "在本地 Markdown 文件中选中文字并添加批注，通过本地 MCP 服务器交给 Claude Code 或 Codex 处理，再回到原文核对修改。仅支持搭载 Apple 芯片且运行 macOS 14 及以上版本的 Mac。试用 7 天后仍可免费阅读和导出，编辑和批注需一次性购买许可。"
+      },
+      "tags": [
+        "macos"
+      ],
+      "links": [
+        {
+          "url": "https://github.com/zhangtuansia/momo-releases/releases",
+          "label": {
+            "en": "Download for macOS",
+            "zh": "下载 macOS 版本"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-14",
+        "level": "source-review",
+        "sources": [
+          "https://momowrite.com/",
+          "https://momowrite.com/llms.txt",
+          "https://momowrite.com/privacy"
+        ],
+        "note": {
+          "en": "Reviewed the official homepage, llms.txt and privacy policy for native Markdown reading and editing, folder opening, GFM/Mermaid/KaTeX rendering, inline comments handed to Claude Code and Codex over local MCP, Apple Silicon and macOS 14+ requirements, and trial and pricing terms; no application test. Submitted by the product's developer. The public GitHub repository hosts signed release builds only, so the app is not tagged open source.",
+          "zh": "核对官网首页、llms.txt 和隐私政策中的原生 Markdown 阅读与编辑、打开文件夹、GFM/Mermaid/KaTeX 渲染、通过本地 MCP 把行内批注交给 Claude Code 和 Codex、Apple Silicon 与 macOS 14 及以上要求，以及试用和价格条款，未进行应用实测。由产品开发者提交。公开的 GitHub 仓库只存放已签名的发布版本，因此未标注开源。"
+        }
+      }
+    },
+    {
+      "id": "textida",
+      "name": {
+        "en": "Textida",
+        "zh": "Textida"
+      },
+      "url": "https://github.com/nks-hub/textida",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "Navigate long Markdown files with a headings panel that stays open as you switch between reading, editing and source views. The reader lays out only visible blocks. Windows packages are unsigned and Linux builds are in preview.",
+        "zh": "阅读长篇 Markdown 文档时，只排版当前可见的内容块。切换阅读、编辑和源码视图时，标题大纲可一直留在侧边，方便跳转。Windows 安装包未签名，Linux 版仍为预览版。"
+      },
+      "tags": [
+        "open-source",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-16",
+        "level": "source-review",
+        "sources": [
+          "https://github.com/nks-hub/textida",
+          "https://github.com/nks-hub/textida/blob/HEAD/LICENSE"
+        ],
+        "note": {
+          "en": "Checked the project README and MIT license for Markdown navigation, rendering and platform support. Submitted by the maintainer. No application test.",
+          "zh": "核对了项目说明中的大纲导航、按需排版、平台限制及 MIT 许可。由维护方推荐，未做应用实测。"
+        }
+      }
+    },
+    {
+      "id": "web2md",
+      "name": {
+        "en": "Web2MD",
+        "zh": "Web2MD"
+      },
+      "url": "https://web2md.org/",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Convert public pages to Markdown on the Web2MD server up to three times a day for free. With Pro, Agent Bridge connects an MCP client to your signed-in Chrome session through the extension and a local bridge. The client receives the page content, including material behind a login.",
+        "zh": "免费版每天可在 Web2MD 服务器上将 3 个公开网页转为 Markdown。Pro 版的 Agent Bridge 通过扩展和本地桥接程序连接已登录的 Chrome，将渲染后的页面内容交给 MCP 客户端。登录后才能阅读的内容也会传给客户端。"
+      },
+      "tags": [
+        "free-tier"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-16",
+        "level": "source-review",
+        "sources": [
+          "https://web2md.org/",
+          "https://web2md.org/agent-bridge",
+          "https://web2md.org/llms.txt"
+        ],
+        "note": {
+          "en": "Checked the official plan comparison for server-side free conversions and the Pro requirement for Agent Bridge. Reviewed the Chrome and MCP setup. Submitted by the developer. No application test.",
+          "zh": "核对了免费版的服务端转换额度、Agent Bridge 的 Pro 版要求以及 Chrome 和 MCP 的连接条件。由开发者推荐，未做应用实测。"
+        }
+      }
+    },
+    {
+      "id": "branchpaper",
+      "name": {
+        "en": "BranchPaper",
+        "zh": "BranchPaper"
+      },
+      "url": "https://branchpaper.com/markdown-to-pdf",
+      "category": "conversion-tools",
+      "parent": null,
+      "description": {
+        "en": "Export Markdown as a portrait A4 or US Letter PDF and optionally bundle it with an SVG outline in one ZIP. The outline follows headings and lists while tables stay in the PDF. Very wide tables may become labeled fields.",
+        "zh": "将 Markdown 导出为 A4 或美式 Letter 纵向 PDF，也可把 PDF 和 SVG 大纲图一起打包下载。标题和列表生成大纲，表格保留在 PDF 中。过宽的表格可能改为逐项列出字段名和值。"
+      },
+      "tags": [
+        "web",
+        "free-tier"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-16",
+        "level": "source-review",
+        "sources": [
+          "https://branchpaper.com/markdown-to-pdf",
+          "https://branchpaper.com/guides/markdown-pdf-examples"
+        ],
+        "note": {
+          "en": "Checked paired export and wide-table behavior in the guide. Extracted text from both published inventory PDFs. IDs LIB-001 through LIB-052 appeared once each in order, with 25 and 27 rows on A4 and 23, 25 and 4 on Letter. Submitted by the maintainer. No application test.",
+          "zh": "核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。"
+        }
+      }
     }
   ]
 }

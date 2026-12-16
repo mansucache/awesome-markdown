@@ -218,6 +218,12 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [Markio](https://markio.korchasa.dev/) - Read local Markdown files on macOS 14 or later and compare two rendered revisions side by side, including diagrams and formulas. This read-only viewer reloads saved changes and exports PDF. One-time purchase.<br>
   <span>`macOS`</span>
 
+- [Momo (momowrite.com)](https://momowrite.com) - Select a passage in a local Markdown file, leave a comment and send it to Claude Code or Codex over a local MCP server. Review edits in the same file. Requires Apple Silicon and macOS 14 or later. After the seven-day trial, reading and export stay free. Editing and comments require a one-time purchase.<br>
+  <span>`macOS` · [Download for macOS](https://github.com/zhangtuansia/momo-releases/releases)</span>
+
+- [Textida](https://github.com/nks-hub/textida) - Navigate long Markdown files with a headings panel that stays open as you switch between reading, editing and source views. The reader lays out only visible blocks. Windows packages are unsigned and Linux builds are in preview.<br>
+  <span>`Open source` · `Windows` · `macOS` · `Linux`</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management
@@ -691,6 +697,9 @@ Identify input and output first. Try representative files before converting a co
 - [TypeFire Markdown Conversion](https://typefire.app/markdown-converter) - Free, no-account conversion using the TypeFire web editor: paste formatted text from Word, Google Docs, web pages or email to obtain Markdown, or open Markdown and download a Word (.docx) file or copy rich text. Word-to-Markdown uses copied text, not direct DOCX import. The publisher states conversion runs in the browser.<br>
   <span>`Free option` · `Web` · [Markdown to Word](https://typefire.app/markdown-to-word)</span>
 
+- [BranchPaper](https://branchpaper.com/markdown-to-pdf) - Export Markdown as a portrait A4 or US Letter PDF and optionally bundle it with an SVG outline in one ZIP. The outline follows headings and lists while tables stay in the PDF. Very wide tables may become labeled fields.<br>
+  <span>`Web` · `Free option`</span>
+
 <a id="转成-markdown"></a>
 
 ### To Markdown
@@ -780,6 +789,9 @@ Choose by input format and execution environment; check headings, tables, images
 
 - [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - An Apify-hosted tool that converts PDF, DOCX, PPTX, XLSX and CSV files to Markdown, JSON tables and RAG chunks that keep their page, slide or sheet number. It detects PDF headings, reads two-column pages in order, runs OCR on scanned PDF pages, and includes PowerPoint speaker notes and chart data. Files are processed on Apify; charges apply per converted document, extra page and OCR page. Unruled PDF tables and tables on scanned pages stay as text, and OCR has been tested on Latin-script text only.<br>
   <span>`Web` · `API` · [Code examples](https://github.com/Donrulezz/apify-document-to-markdown)</span>
+
+- [Web2MD](https://web2md.org/) - Convert public pages to Markdown on the Web2MD server up to three times a day for free. With Pro, Agent Bridge connects an MCP client to your signed-in Chrome session through the extension and a local bridge. The client receives the page content, including material behind a login.<br>
+  <span>`Free option`</span>
 
 <a id="转成图片"></a>
 

@@ -1,5 +1,10 @@
 # Changelog / 更新记录
 
+## 2026-12-16
+
+- Added Momo for sending inline comments to coding agents and Textida for navigating long documents.「Markdown 编辑器与阅读器」新增 Momo 和 Textida，分别适合将文中批注交给编程助手和阅读长文档。
+- Added Web2MD for converting pages from an active Chrome session and BranchPaper for exporting a PDF with an SVG outline. 新增 Web2MD 和 BranchPaper，可分别将当前 Chrome 会话中的网页转为 Markdown、将文档导出为 PDF 并附上 SVG 大纲图。
+
 ## 2026-12-11
 
 - Added Document to Markdown & JSON to To Markdown, with its hosted processing, charges and OCR limits.「转为 Markdown」新增 Document to Markdown & JSON，注明托管处理、收费方式与 OCR 限制。

@@ -210,6 +210,12 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Markio](https://markio.korchasa.dev/) - 在 macOS 14 及以上版本只读查看本地 Markdown 文件，可并排比较两版文档，图表和公式也按渲染后的效果显示。文件保存后自动刷新，支持导出 PDF。应用需一次性购买。<br>
   <span>`macOS`</span>
 
+- [Momo（momowrite.com）](https://momowrite.com) - 在本地 Markdown 文件中选中文字并添加批注，通过本地 MCP 服务器交给 Claude Code 或 Codex 处理，再回到原文核对修改。仅支持搭载 Apple 芯片且运行 macOS 14 及以上版本的 Mac。试用 7 天后仍可免费阅读和导出，编辑和批注需一次性购买许可。<br>
+  <span>`macOS` · [下载 macOS 版本](https://github.com/zhangtuansia/momo-releases/releases)</span>
+
+- [Textida](https://github.com/nks-hub/textida) - 阅读长篇 Markdown 文档时，只排版当前可见的内容块。切换阅读、编辑和源码视图时，标题大纲可一直留在侧边，方便跳转。Windows 安装包未签名，Linux 版仍为预览版。<br>
+  <span>`开源` · `Windows` · `macOS` · `Linux`</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。
@@ -649,6 +655,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [TypeFire Markdown 转换](https://typefire.app/markdown-converter) - 使用 TypeFire 网页编辑器免费、免账号转换：粘贴 Word、Google Docs、网页或邮件中的富文本，转为 Markdown；也可打开 Markdown，下载 Word（.docx）或复制富文本。Word 转 Markdown 通过复制粘贴文本完成，并非直接导入 DOCX 文件。开发者说明转换在浏览器内进行。<br>
   <span>`提供免费方案` · `Web` · [Markdown 转 Word](https://typefire.app/markdown-to-word)</span>
 
+- [BranchPaper](https://branchpaper.com/markdown-to-pdf) - 将 Markdown 导出为 A4 或美式 Letter 纵向 PDF，也可把 PDF 和 SVG 大纲图一起打包下载。标题和列表生成大纲，表格保留在 PDF 中。过宽的表格可能改为逐项列出字段名和值。<br>
+  <span>`Web` · `提供免费方案`</span>
+
 ### 转成 Markdown
 
 按输入格式与运行方式选择，再用样例核对标题、表格、图片和公式。
@@ -736,6 +745,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 
 - [Document to Markdown & JSON](https://apify.com/donrulezz/document-to-markdown) - 在 Apify 上将 PDF、DOCX、PPTX、XLSX 和 CSV 转成 Markdown、JSON 表格和供检索增强生成（RAG）使用的文本块，保留页码、幻灯片编号或工作表名。可识别 PDF 标题，按栏读取双栏页面，对扫描页做文字识别（OCR），也能提取 PowerPoint 演讲者备注和图表数据。按文档数、额外页数和 OCR 页数计费。PDF 中没有边框的表格和扫描页中的表格只输出文本。OCR 仅用拉丁字母文本测试过。<br>
   <span>`Web` · `API` · [代码示例](https://github.com/Donrulezz/apify-document-to-markdown)</span>
+
+- [Web2MD](https://web2md.org/) - 免费版每天可在 Web2MD 服务器上将 3 个公开网页转为 Markdown。Pro 版的 Agent Bridge 通过扩展和本地桥接程序连接已登录的 Chrome，将渲染后的页面内容交给 MCP 客户端。登录后才能阅读的内容也会传给客户端。<br>
+  <span>`提供免费方案`</span>
 
 ### 转成图片
 
