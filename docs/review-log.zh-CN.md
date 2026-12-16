@@ -222,3 +222,4 @@
 | Textida | 2026-12-16 | 专项来源核对 | 核对了项目说明中的大纲导航、按需排版、平台限制及 MIT 许可。由维护方推荐，未做应用实测。 | [1](https://github.com/nks-hub/textida) [2](https://github.com/nks-hub/textida/blob/HEAD/LICENSE) |
 | Web2MD | 2026-12-16 | 专项来源核对 | 核对了免费版的服务端转换额度、Agent Bridge 的 Pro 版要求以及 Chrome 和 MCP 的连接条件。由开发者推荐，未做应用实测。 | [1](https://web2md.org/) [2](https://web2md.org/agent-bridge) [3](https://web2md.org/llms.txt) |
 | BranchPaper | 2026-12-16 | 专项来源核对 | 核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。 | [1](https://branchpaper.com/markdown-to-pdf) [2](https://branchpaper.com/guides/markdown-pdf-examples) |
+| EazyReader | 2026-12-16 | 专项来源核对 | 核对了官网首页和公开仓库 README 中的阅读视图、阅读室、Mac 与 Windows 免费下载、浏览器扩展及本地阅读说明，未进行应用实测。由 EazyReader 团队成员提交。应用为专有免费软件，因此未标注开源。 | [1](https://eazyreader.ai/) [2](https://github.com/Chiadok/eazyreader) |

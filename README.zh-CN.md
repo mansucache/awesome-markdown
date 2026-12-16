@@ -216,6 +216,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Textida](https://github.com/nks-hub/textida) - 阅读长篇 Markdown 文档时，只排版当前可见的内容块。切换阅读、编辑和源码视图时，标题大纲可一直留在侧边，方便跳转。Windows 安装包未签名，Linux 版仍为预览版。<br>
   <span>`开源` · `Windows` · `macOS` · `Linux`</span>
 
+- [EazyReader](https://eazyreader.ai) - 面向 Mac 和 PC 的免费 Markdown 阅读器，以简洁舒适的阅读视图打开 .md 文件，呈现清晰的标题和适宜的行宽。可用阅读室（Reading Rooms）按项目归类计划、笔记和规格说明。阅读不会改动原文件。Chrome、Firefox 和 Safari 浏览器扩展无需账号即可使用。<br>
+  <span>`提供免费方案` · `macOS` · `Windows` · [下载 Mac 和 Windows 版本](https://eazyreader.ai/#download)</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。

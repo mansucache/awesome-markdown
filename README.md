@@ -224,6 +224,9 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [Textida](https://github.com/nks-hub/textida) - Navigate long Markdown files with a headings panel that stays open as you switch between reading, editing and source views. The reader lays out only visible blocks. Windows packages are unsigned and Linux builds are in preview.<br>
   <span>`Open source` · `Windows` · `macOS` · `Linux`</span>
 
+- [EazyReader](https://eazyreader.ai) - A free Markdown reader for Mac and PC that opens .md files in a calm reading view, with real headings and a comfortable line length. Reading Rooms group plans, notes and specs by project. Reading never changes the file. Browser extensions for Chrome, Firefox and Safari need no account.<br>
+  <span>`Free option` · `macOS` · `Windows` · [Download for Mac and Windows](https://eazyreader.ai/#download)</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management

@@ -7576,6 +7576,47 @@
           "zh": "核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。"
         }
       }
+    },
+    {
+      "id": "eazyreader",
+      "name": {
+        "en": "EazyReader",
+        "zh": "EazyReader"
+      },
+      "url": "https://eazyreader.ai",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "A free Markdown reader for Mac and PC that opens .md files in a calm reading view, with real headings and a comfortable line length. Reading Rooms group plans, notes and specs by project. Reading never changes the file. Browser extensions for Chrome, Firefox and Safari need no account.",
+        "zh": "面向 Mac 和 PC 的免费 Markdown 阅读器，以简洁舒适的阅读视图打开 .md 文件，呈现清晰的标题和适宜的行宽。可用阅读室（Reading Rooms）按项目归类计划、笔记和规格说明。阅读不会改动原文件。Chrome、Firefox 和 Safari 浏览器扩展无需账号即可使用。"
+      },
+      "tags": [
+        "free-tier",
+        "macos",
+        "windows"
+      ],
+      "links": [
+        {
+          "url": "https://eazyreader.ai/#download",
+          "label": {
+            "en": "Download for Mac and Windows",
+            "zh": "下载 Mac 和 Windows 版本"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-16",
+        "level": "source-review",
+        "sources": [
+          "https://eazyreader.ai/",
+          "https://github.com/Chiadok/eazyreader"
+        ],
+        "note": {
+          "en": "Reviewed the official homepage and the public storefront repository README for the reading view, Reading Rooms, free Mac and Windows downloads, browser extensions and local-only reading; no application test. Submitted by someone who works on EazyReader. The app is proprietary freeware, so it is not tagged open source.",
+          "zh": "核对了官网首页和公开仓库 README 中的阅读视图、阅读室、Mac 与 Windows 免费下载、浏览器扩展及本地阅读说明，未进行应用实测。由 EazyReader 团队成员提交。应用为专有免费软件，因此未标注开源。"
+        }
+      }
     }
   ]
 }
