@@ -7197,6 +7197,45 @@
       }
     },
     {
+      "id": "convoexport",
+      "name": {
+        "en": "ConvoExport",
+        "zh": "ConvoExport"
+      },
+      "url": "https://microsoftedge.microsoft.com/addons/detail/convoexport/akkapiafnelednmcejjeihoggdccbhle",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "A Microsoft Edge extension that exports the single ChatGPT or Claude conversation open in the tab to Markdown, Word (.docx) or print-ready HTML/PDF, fully locally with no account, no API key and no network requests. Free for 3 exports per day; a one-time Pro unlock (¥19.9) removes the daily limit. Currently Edge-only and single-conversation only; there is no batch export, no Chrome Web Store or Firefox listing yet.",
+        "zh": "Microsoft Edge 浏览器扩展，将当前标签页中打开的单条 ChatGPT 或 Claude 对话导出为 Markdown、Word（.docx）或可打印的 HTML/PDF，完全本地运行、无需账号、无需 API Key、无网络请求。免费版每天 3 次导出；一次性付费 Pro（¥19.9）解除每日上限。目前仅上架 Edge、仅支持单条对话导出；尚无批量导出，也无 Chrome Web Store 或 Firefox 版本。"
+      },
+      "tags": [
+        "free-tier"
+      ],
+      "links": [
+        {
+          "url": "https://alapha888.github.io/convo-export-privacy/",
+          "label": {
+            "en": "Privacy policy",
+            "zh": "隐私政策"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-17",
+        "level": "metadata",
+        "sources": [
+          "https://microsoftedge.microsoft.com/addons/detail/convoexport/akkapiafnelednmcejjeihoggdccbhle",
+          "https://alapha888.github.io/convo-export-privacy/"
+        ],
+        "note": {
+          "en": "Submitted by the author (affiliation disclosed). Store listing and privacy page checked on 2026-12-17; this is a metadata check, not an independent functional test. Unlike bulk JSON archive converters or Obsidian-sync tools such as KeepThread, it exports only the one conversation already open in the tab, with no sync and no account.",
+          "zh": "由作者本人提交（已披露关联）。2026-12-17 核对商店页与隐私页；此为元数据核验，非独立功能实测。与批量 JSON 导出包转换工具或 KeepThread 等 Obsidian 同步工具不同，它只导出当前标签页已打开的那一条对话，无同步、无需账号。"
+        }
+      }
+    },
+    {
       "id": "myonlinetext-markdown",
       "name": {
         "en": "MyOnlineText Markdown Tools",

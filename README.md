@@ -784,6 +784,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [KeepThread](https://keepthread.jianlanzhiwei.com) - Export open AI conversations from ChatGPT, Claude and other services to Markdown. Chromium browsers can sync updates to a local Obsidian folder. Firefox offers file export or Obsidian links instead. Single chats and five folder syncs are free. Batch export and unlimited sync require Pro.<br>
   <span>`Free option` · [Chrome Web Store](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keepthread/) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani) · [AI LaTeX Fixer](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) · [Privacy policy](https://keepthread.jianlanzhiwei.com/privacy.html)</span>
 
+- [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/convoexport/akkapiafnelednmcejjeihoggdccbhle) - A Microsoft Edge extension that exports the single ChatGPT or Claude conversation open in the tab to Markdown, Word (.docx) or print-ready HTML/PDF, fully locally with no account, no API key and no network requests. Free for 3 exports per day; a one-time Pro unlock (¥19.9) removes the daily limit. Currently Edge-only and single-conversation only; there is no batch export, no Chrome Web Store or Firefox listing yet.<br>
+  <span>`Free option` · [Privacy policy](https://alapha888.github.io/convo-export-privacy/)</span>
+
 - [MyOnlineText Markdown Tools](https://myonlinetext.top/tools/html-to-markdown/) - Browser tools for converting HTML snippets or CSV/TSV to Markdown and generating Markdown tables. Conversion runs in the browser and accepts text input.<br>
   <span>`Web` · [CSV to Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Table Generator](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 

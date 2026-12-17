@@ -740,6 +740,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [KeepThread](https://keepthread.jianlanzhiwei.com) - 将 ChatGPT、Claude 等网页中打开的对话导出为 Markdown。在 Chromium 浏览器中，可将后续对话同步到本地 Obsidian 文件夹。Firefox 支持导出文件或通过链接写入 Obsidian。单条对话导出和前 5 次文件夹同步免费，批量导出和不限次数同步需购买 Pro。<br>
   <span>`提供免费方案` · [Chrome 应用店](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf) · [Firefox 附加组件](https://addons.mozilla.org/en-US/firefox/addon/keepthread/) · [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani) · [AI LaTeX 公式修复器](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html) · [隐私政策](https://keepthread.jianlanzhiwei.com/privacy.html)</span>
 
+- [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/convoexport/akkapiafnelednmcejjeihoggdccbhle) - Microsoft Edge 浏览器扩展，将当前标签页中打开的单条 ChatGPT 或 Claude 对话导出为 Markdown、Word（.docx）或可打印的 HTML/PDF，完全本地运行、无需账号、无需 API Key、无网络请求。免费版每天 3 次导出；一次性付费 Pro（¥19.9）解除每日上限。目前仅上架 Edge、仅支持单条对话导出；尚无批量导出，也无 Chrome Web Store 或 Firefox 版本。<br>
+  <span>`提供免费方案` · [隐私政策](https://alapha888.github.io/convo-export-privacy/)</span>
+
 - [MyOnlineText Markdown 工具集](https://myonlinetext.top/tools/html-to-markdown/) - 在浏览器本地将 HTML 片段或 CSV/TSV 文本转为 Markdown，并提供 Markdown 表格生成工具。<br>
   <span>`Web` · [CSV 转 Markdown](https://myonlinetext.top/tools/csv-to-markdown/) · [Markdown 表格生成](https://myonlinetext.top/tools/markdown-table-generator/)</span>
 
