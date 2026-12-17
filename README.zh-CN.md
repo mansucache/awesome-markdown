@@ -445,6 +445,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Handoff](https://handoff.host/) - 上传 Markdown 文件即可发布为托管网页。沿用同一网址标识再次上传，分享链接保持不变，旧版本仍能单独访问。免费方案限 5 个文件，每页最多 2 MB。<br>
   <span>`Web` · `API` · `提供免费方案`</span>
 
+- [AnyShare](https://anyshare.ai) - 通过浏览器上传、API 或 MCP 服务器，将 Markdown 文件、文件夹或 .zip 发布为托管网页并返回可分享链接。分享无需账号；未登录发布的链接 1 小时后过期（除非保存），保存后或在账号中发布的链接保留 30 天。也支持 HTML、React 组件、PDF 等其他文件。<br>
+  <span>`Web` · `API` · `提供免费方案`</span>
+
 ### 静态网站
 
 本节包含静态构建工具与浏览器动态加载工具。按构建环境、主题需求和交互能力选择。

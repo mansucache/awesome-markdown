@@ -222,3 +222,4 @@
 | Textida | 2026-12-16 | 专项来源核对 | 核对了项目说明中的大纲导航、按需排版、平台限制及 MIT 许可。由维护方推荐，未做应用实测。 | [1](https://github.com/nks-hub/textida) [2](https://github.com/nks-hub/textida/blob/HEAD/LICENSE) |
 | Web2MD | 2026-12-16 | 专项来源核对 | 核对了免费版的服务端转换额度、Agent Bridge 的 Pro 版要求以及 Chrome 和 MCP 的连接条件。由开发者推荐，未做应用实测。 | [1](https://web2md.org/) [2](https://web2md.org/agent-bridge) [3](https://web2md.org/llms.txt) |
 | BranchPaper | 2026-12-16 | 专项来源核对 | 核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。 | [1](https://branchpaper.com/markdown-to-pdf) [2](https://branchpaper.com/guides/markdown-pdf-examples) |
+| AnyShare | 2026-12-17 | 专项来源核对 | 已核对官方 llms.txt 和 MCP 文档中的 Markdown 支持、发布方式、保留期限与上传限制（每次上传最多 50 MB）。由开发者推荐，未实测发布。 | [1](https://anyshare.ai) [2](https://anyshare.ai/llms.txt) [3](https://anyshare.ai/docs/mcp) |
