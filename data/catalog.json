@@ -7576,6 +7576,40 @@
           "zh": "核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。"
         }
       }
+    },
+    {
+      "id": "anyshare",
+      "name": {
+        "en": "AnyShare",
+        "zh": "AnyShare"
+      },
+      "url": "https://anyshare.ai",
+      "category": "website-generation-and-typesetting",
+      "parent": null,
+      "description": {
+        "en": "Publishes a Markdown file, folder or .zip as a hosted page and returns a shareable link, through a browser upload, API or MCP server. No account is needed to share; links published without one expire after 1 hour unless kept, and kept or account links last 30 days. Also accepts HTML, React components, PDFs and other files.",
+        "zh": "通过浏览器上传、API 或 MCP 服务器，将 Markdown 文件、文件夹或 .zip 发布为托管网页并返回可分享链接。分享无需账号；未登录发布的链接 1 小时后过期（除非保存），保存后或在账号中发布的链接保留 30 天。也支持 HTML、React 组件、PDF 等其他文件。"
+      },
+      "tags": [
+        "web",
+        "api",
+        "free-tier"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-17",
+        "level": "source-review",
+        "sources": [
+          "https://anyshare.ai",
+          "https://anyshare.ai/llms.txt",
+          "https://anyshare.ai/docs/mcp"
+        ],
+        "note": {
+          "en": "Reviewed the official llms.txt and MCP documentation for Markdown support, publishing methods, retention and upload limits (50 MB per upload). Recommended by its maker; no publishing test.",
+          "zh": "已核对官方 llms.txt 和 MCP 文档中的 Markdown 支持、发布方式、保留期限与上传限制（每次上传最多 50 MB）。由开发者推荐，未实测发布。"
+        }
+      }
     }
   ]
 }

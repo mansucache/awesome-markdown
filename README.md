@@ -469,6 +469,9 @@ Prioritize capture and task management, and check Markdown export if migration m
 - [Handoff](https://handoff.host/) - Upload a Markdown file to publish a hosted page. Reuse its slug to update the same link and keep earlier versions at separate URLs. The free plan allows five files and 2 MB per page.<br>
   <span>`Web` · `API` · `Free option`</span>
 
+- [AnyShare](https://anyshare.ai) - Publishes a Markdown file, folder or .zip as a hosted page and returns a shareable link, through a browser upload, API or MCP server. No account is needed to share; links published without one expire after 1 hour unless kept, and kept or account links last 30 days. Also accepts HTML, React components, PDFs and other files.<br>
+  <span>`Web` · `API` · `Free option`</span>
+
 <a id="静态网站"></a>
 
 ### Static Site Generators
