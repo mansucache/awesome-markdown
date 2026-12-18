@@ -749,6 +749,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Web2MD](https://web2md.org/) - 免费版每天可在 Web2MD 服务器上将 3 个公开网页转为 Markdown。Pro 版的 Agent Bridge 通过扩展和本地桥接程序连接已登录的 Chrome，将渲染后的页面内容交给 MCP 客户端。登录后才能阅读的内容也会传给客户端。<br>
   <span>`提供免费方案`</span>
 
+- [PDFtoMD](https://pdftomd.page/) - 纯浏览器本地运行的 PDF 转 Markdown 工作台，支持原件与结果并排对照、在线编辑、PDF H1-H6 标题标签恢复、同页脚注、批量/ZIP 导出及单文件浏览器 WebAssembly OCR（限 50 MB / 20 页扫描页，支持英文及简中+英文）。文本型 PDF 单文件支持至 200 MB / 1,000 页，免登录且不上传文件；图片、复杂表格与 LaTeX 公式不自动重建，需人工复核。<br>
+  <span>`Web` · [对照样例](https://github.com/MarxHu/pdf-to-markdown-review-examples) · [隐私说明](https://pdftomd.page/privacy/)</span>
+
 ### 转成图片
 
 单次制作关注排版预览，批量生成关注 API、部署方式与主题定制。

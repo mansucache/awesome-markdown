@@ -793,6 +793,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [Web2MD](https://web2md.org/) - Convert public pages to Markdown on the Web2MD server up to three times a day for free. With Pro, Agent Bridge connects an MCP client to your signed-in Chrome session through the extension and a local bridge. The client receives the page content, including material behind a login.<br>
   <span>`Free option`</span>
 
+- [PDFtoMD](https://pdftomd.page/) - Browser-local PDF to Markdown workbench with side-by-side preview, inline editing, PDF H1-H6 heading tag recovery, optional same-page footnotes, batch/ZIP export, and single-file WebAssembly OCR (up to 50 MB / 20 scanned pages, English and Simplified Chinese + English). Processes up to 200 MB and 1,000 pages per text PDF with no account and no file upload; images, complex tables, and LaTeX equations are omitted or require manual review.<br>
+  <span>`Web` · [Samples](https://github.com/MarxHu/pdf-to-markdown-review-examples) · [Privacy](https://pdftomd.page/privacy/)</span>
+
 <a id="转成图片"></a>
 
 ### Image Generation
