@@ -7576,6 +7576,54 @@
           "zh": "核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。"
         }
       }
+    },
+    {
+      "id": "pdftomd",
+      "name": {
+        "en": "PDFtoMD",
+        "zh": "PDFtoMD"
+      },
+      "url": "https://pdftomd.page/",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Browser-local PDF to Markdown workbench with side-by-side preview, inline editing, PDF H1-H6 heading tag recovery, optional same-page footnotes, batch/ZIP export, and single-file WebAssembly OCR (up to 50 MB / 20 scanned pages, English and Simplified Chinese + English). Processes up to 200 MB and 1,000 pages per text PDF with no account and no file upload; images, complex tables, and LaTeX equations are omitted or require manual review.",
+        "zh": "纯浏览器本地运行的 PDF 转 Markdown 工作台，支持原件与结果并排对照、在线编辑、PDF H1-H6 标题标签恢复、同页脚注、批量/ZIP 导出及单文件浏览器 WebAssembly OCR（限 50 MB / 20 页扫描页，支持英文及简中+英文）。文本型 PDF 单文件支持至 200 MB / 1,000 页，免登录且不上传文件；图片、复杂表格与 LaTeX 公式不自动重建，需人工复核。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Samples",
+            "zh": "对照样例"
+          },
+          "url": "https://github.com/MarxHu/pdf-to-markdown-review-examples"
+        },
+        {
+          "label": {
+            "en": "Privacy",
+            "zh": "隐私说明"
+          },
+          "url": "https://pdftomd.page/privacy/"
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-18",
+        "level": "source-review",
+        "sources": [
+          "https://pdftomd.page/",
+          "https://pdftomd.page/how-it-works/",
+          "https://pdftomd.page/privacy/",
+          "https://github.com/MarxHu/pdf-to-markdown-review-examples"
+        ],
+        "note": {
+          "en": "Checked the official tool pages, privacy disclosure, and CC0 reproducible sample repository (4 self-authored PDFs with unedited Markdown outputs and SHA-256 checksums) for 200 MB/1,000-page local text limits, same-page footnotes, and 50 MB/20-page single-file browser OCR limits. The web app itself is not open source. Submitted by the developer; no independent application test.",
+          "zh": "核对了官方工具页、隐私说明及 CC0 可复现对照样例仓库（含 4 份自研 PDF、未编辑 Markdown 输出与 SHA-256 校验和），确认 200 MB/1,000 页本地文本上限、同页脚注及 50 MB/20 页单文件浏览器 OCR 限制。网页应用本身并非开源。由开发者提交，未进行独立应用实测。"
+        }
+      }
     }
   ]
 }
