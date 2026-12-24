@@ -224,6 +224,12 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [Textida](https://github.com/nks-hub/textida) - Navigate long Markdown files with a headings panel that stays open as you switch between reading, editing and source views. The reader lays out only visible blocks. Windows packages are unsigned and Linux builds are in preview.<br>
   <span>`Open source` · `Windows` · `macOS` · `Linux`</span>
 
+- [EazyReader](https://eazyreader.ai) - Free desktop Markdown reader and editor for macOS and Windows with a reading-first view and Reading Rooms to group plans, notes and specs by project. Reading does not modify files; Chrome, Firefox and Safari extensions need no account. Requires macOS 26 or later (notarized) or Windows 10/11 (may trigger a SmartScreen warning); proprietary freeware.<br>
+  <span>`Free option` · `macOS` · `Windows` · [Download for Mac and Windows](https://eazyreader.ai/#download)</span>
+
+- [Mardo](https://mardoapp.com/) - Free Markdown reader for iPhone and iPad (iOS/iPadOS 16.4+) that opens local .md files offline with a table of contents and no account required; optional sign-in adds sync and AI tool saving. Reading only without general text editing. Closed source; the developer notes footnotes and raw inline HTML render as literal text and fenced JSON has no syntax coloring.<br>
+  <span>`Free option` · `iOS` · [App Store](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management
@@ -700,6 +706,9 @@ Identify input and output first. Try representative files before converting a co
 - [BranchPaper](https://branchpaper.com/markdown-to-pdf) - Export Markdown as a portrait A4 or US Letter PDF and optionally bundle it with an SVG outline in one ZIP. The outline follows headings and lists while tables stay in the PDF. Very wide tables may become labeled fields.<br>
   <span>`Web` · `Free option`</span>
 
+- [PDFMDTools Markdown to PDF](https://pdfmdtools.com/markdown-to-pdf) - Free browser-local Markdown-to-PDF converter (no account or upload) with optional page breaks before each H2, pre-download PDF pagination review, column-fit tables, and clicking a table row in PDF review to return to its Markdown source line. Supports A4/Letter, portrait/landscape and margin controls. Proprietary; live preview and exported PDF can wrap differently, fonts map to built-in PDF fonts, and long sections may still span pages.<br>
+  <span>`Web` · [Pagination example](https://pdfmdtools.com/markdown-to-pdf#shift-cards)</span>
+
 <a id="转成-markdown"></a>
 
 ### To Markdown
@@ -793,6 +802,12 @@ Choose by input format and execution environment; check headings, tables, images
 - [Web2MD](https://web2md.org/) - Convert public pages to Markdown on the Web2MD server up to three times a day for free. With Pro, Agent Bridge connects an MCP client to your signed-in Chrome session through the extension and a local bridge. The client receives the page content, including material behind a login.<br>
   <span>`Free option`</span>
 
+- [PDFtoMD](https://pdftomd.page/) - Browser-local PDF to Markdown workbench with side-by-side preview, inline editing, PDF H1-H6 heading tag recovery, optional same-page footnotes, batch/ZIP export, and single-file WebAssembly OCR (up to 50 MB / 20 scanned pages, English and Simplified Chinese + English). Processes up to 200 MB and 1,000 pages per text PDF with no account and no file upload; images, complex tables, and LaTeX equations are omitted or require manual review.<br>
+  <span>`Web` · [Samples](https://github.com/MarxHu/pdf-to-markdown-review-examples) · [Privacy](https://pdftomd.page/privacy/)</span>
+
+- [markdownwise](https://markdownwise.com/) - Hosted web converter for both PDF to Markdown (with multi-column reading order, OCR and an extracted image ZIP) and Markdown to styled PDF (from .md or .zip with images). Free without an account for 10 PDFs/day (up to 250 MB, 800 pages, 45 OCR pages per PDF) and 30 Markdown-to-PDF files/day; one-time passes raise limits. Server-side processing, closed source, no password-protected PDFs, and Markdown to PDF shows raw HTML as text with no manual page breaks.<br>
+  <span>`Web` · `Free option` · [Pricing](https://markdownwise.com/pricing) · [Benchmark](https://github.com/strivestrat/pdf-to-markdown-benchmark)</span>
+
 <a id="转成图片"></a>
 
 ### Image Generation
@@ -853,6 +868,12 @@ Formatting checks, natural-language rules and editor navigation solve different 
 
 - [lychee](https://github.com/lycheeverse/lychee) - Checks links in Markdown, HTML and other inputs from the command line or CI. Access blocks and timeouts require review rather than automatic link removal.<br>
   <span>`Open source` · `CLI` · [Website](https://lychee.cli.rs/)</span>
+
+- [Codex OSS Starter](https://github.com/DioExodus99/codex-oss-starter) - Offline Python 3.10+ CLI that compares two revisions of a local Markdown documentation folder to flag links and anchors that still resolve after headings move or swap but may point to the wrong section, complementing reachability checkers such as lychee. Uses only the Python standard library; does not check remote URLs, and flagged warnings require human review.<br>
+  <span>`Open source` · `CLI` · `Python` · [Examples](https://github.com/DioExodus99/codex-oss-starter/tree/main/examples)</span>
+
+- [Qiayan Markdown ZIP Link Checker](https://tools.qiayanai.com/tools/markdown-zip-link-checker/) - Browser-local checker that inspects a packaged .zip of Markdown files and attachments for missing or invalid relative links and image paths without extracting the archive or uploading files, and exports a CSV report. Free with no sign-in; limited to 30 MiB ZIPs with UTF-8 Markdown, checks only paths inside the archive (not external URLs), and is closed source.<br>
+  <span>`Web`</span>
 
 <a id="ai-相关工具"></a>
 

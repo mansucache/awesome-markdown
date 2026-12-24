@@ -216,6 +216,12 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Textida](https://github.com/nks-hub/textida) - 阅读长篇 Markdown 文档时，只排版当前可见的内容块。切换阅读、编辑和源码视图时，标题大纲可一直留在侧边，方便跳转。Windows 安装包未签名，Linux 版仍为预览版。<br>
   <span>`开源` · `Windows` · `macOS` · `Linux`</span>
 
+- [EazyReader](https://eazyreader.ai) - 面向 macOS 和 Windows 的免费 Markdown 阅读与编辑工具，提供以阅读为主的排版视图，并可通过阅读室（Reading Rooms）按项目归类计划、笔记与规格说明。纯阅读不会改动原文件，并提供免登录的 Chrome、Firefox 和 Safari 扩展。需 macOS 26 及以上（已公证）或 Windows 10/11（可能出现 SmartScreen 提示）；专有免费软件，未开源。<br>
+  <span>`提供免费方案` · `macOS` · `Windows` · [下载 Mac 和 Windows 版本](https://eazyreader.ai/#download)</span>
+
+- [Mardo](https://mardoapp.com/) - 面向 iPhone 和 iPad（iOS/iPadOS 16.4 及以上）的免费 Markdown 阅读器，免登录即可离线打开本地 .md 文件并通过目录跳转；可选登录以同步文档或接入 AI 工具保存文件。仅支持阅读，不提供常规文本编辑。未开源；开发者说明脚注和行内原始 HTML 会原样显示，JSON 代码块无语法高亮。<br>
+  <span>`提供免费方案` · `iOS` · [App Store](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。
@@ -658,6 +664,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [BranchPaper](https://branchpaper.com/markdown-to-pdf) - 将 Markdown 导出为 A4 或美式 Letter 纵向 PDF，也可把 PDF 和 SVG 大纲图一起打包下载。标题和列表生成大纲，表格保留在 PDF 中。过宽的表格可能改为逐项列出字段名和值。<br>
   <span>`Web` · `提供免费方案`</span>
 
+- [PDFMDTools Markdown to PDF](https://pdfmdtools.com/markdown-to-pdf) - 免登录、在浏览器本地运行的免费 Markdown 转 PDF 工具，支持按 H2 标题自动分页、下载前核对 PDF 分页效果、按内容适配表格列宽，以及在 PDF 审阅视图中点击表格行跳回对应 Markdown 源码行。支持 A4/Letter、纵横版与页边距设置。专有工具未开源，实时预览与导出 PDF 的换行可能存在差异，字体映射到 PDF 内置字体，较长章节仍可能跨页。<br>
+  <span>`Web` · [分页示例](https://pdfmdtools.com/markdown-to-pdf#shift-cards)</span>
+
 ### 转成 Markdown
 
 按输入格式与运行方式选择，再用样例核对标题、表格、图片和公式。
@@ -749,6 +758,12 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Web2MD](https://web2md.org/) - 免费版每天可在 Web2MD 服务器上将 3 个公开网页转为 Markdown。Pro 版的 Agent Bridge 通过扩展和本地桥接程序连接已登录的 Chrome，将渲染后的页面内容交给 MCP 客户端。登录后才能阅读的内容也会传给客户端。<br>
   <span>`提供免费方案`</span>
 
+- [PDFtoMD](https://pdftomd.page/) - 纯浏览器本地运行的 PDF 转 Markdown 工作台，支持原件与结果并排对照、在线编辑、PDF H1-H6 标题标签恢复、同页脚注、批量/ZIP 导出及单文件浏览器 WebAssembly OCR（限 50 MB / 20 页扫描页，支持英文及简中+英文）。文本型 PDF 单文件支持至 200 MB / 1,000 页，免登录且不上传文件；图片、复杂表格与 LaTeX 公式不自动重建，需人工复核。<br>
+  <span>`Web` · [对照样例](https://github.com/MarxHu/pdf-to-markdown-review-examples) · [隐私说明](https://pdftomd.page/privacy/)</span>
+
+- [markdownwise](https://markdownwise.com/) - 支持 PDF 与 Markdown 双向转换的在线服务：PDF 转 Markdown 支持多栏顺序、扫描页 OCR 与图片打包下载，Markdown 转 PDF 支持 .md 或含图 .zip 及多种版式。免登录每天免费转换 10 份 PDF（单份最高 250 MB / 800 页，每份最多 45 页 OCR）及 30 份 Markdown 转 PDF，另有不自动续费的按期通行证。文件在服务端处理且应用未开源，不支持加密 PDF，转 PDF 时原始 HTML 原样显示且不支持手动分页。<br>
+  <span>`Web` · `提供免费方案` · [价格说明](https://markdownwise.com/pricing) · [评测仓库](https://github.com/strivestrat/pdf-to-markdown-benchmark)</span>
+
 ### 转成图片
 
 单次制作关注排版预览，批量生成关注 API、部署方式与主题定制。
@@ -801,6 +816,12 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 
 - [lychee](https://github.com/lycheeverse/lychee) - 在命令行或 CI 中检查 Markdown、HTML 等输入中的链接；访问受阻或超时需要人工判断，不能直接据此删链接。<br>
   <span>`开源` · `CLI` · [官网](https://lychee.cli.rs/)</span>
+
+- [Codex OSS Starter](https://github.com/DioExodus99/codex-oss-starter) - 离线 Python 3.10+ 命令行工具，通过对比两个本地 Markdown 文档目录版本，提示章节调整或同名标题互换后虽仍可打开、但可能指向错误内容的链接与锚点，补充 lychee 等常规可达性检查的盲区。仅依赖 Python 标准库，不检查远程网址，提示结果需人工复核。<br>
+  <span>`开源` · `CLI` · `Python` · [示例](https://github.com/DioExodus99/codex-oss-starter/tree/main/examples)</span>
+
+- [Qiayan Markdown ZIP Link Checker](https://tools.qiayanai.com/tools/markdown-zip-link-checker/) - 在浏览器本地运行的压缩包链接检查工具，无需解压或上传文件，即可核查打包好的 Markdown 与附件 ZIP 中缺失或无效的相对链接和图片路径，并导出 CSV 报告。免费免登录，限 30 MiB 以内的 ZIP 与 UTF-8 编码 Markdown，仅检查包内路径而不验证外部网址，未开源。<br>
+  <span>`Web`</span>
 
 ### AI 相关工具
 

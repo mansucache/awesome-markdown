@@ -1,5 +1,11 @@
 # Changelog / 更新记录
 
+## 2026-12-24
+
+- Added EazyReader for macOS/Windows Markdown reading with Reading Rooms and Mardo for offline iPhone/iPad reading.「Markdown 编辑器与阅读器」新增 EazyReader（支持阅读室的桌面阅读与编辑工具）与 Mardo（iPhone/iPad 本地离线阅读器）。
+- Added PDFtoMD, markdownwise and PDFMDTools Markdown to PDF for local or hosted PDF/Markdown conversion and pagination review.「转换工具」与「转成 Markdown」新增 PDFtoMD、markdownwise 和 PDFMDTools Markdown to PDF。
+- Added Codex OSS Starter and Qiayan Markdown ZIP Link Checker for revision-aware anchor checks and browser-local ZIP relative link checks.「检查与辅助」新增 Codex OSS Starter 与 Qiayan Markdown ZIP Link Checker。
+
 ## 2026-12-16
 
 - Added Momo for sending inline comments to coding agents and Textida for navigating long documents.「Markdown 编辑器与阅读器」新增 Momo 和 Textida，分别适合将文中批注交给编程助手和阅读长文档。

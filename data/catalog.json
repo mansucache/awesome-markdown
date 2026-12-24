@@ -7576,6 +7576,293 @@
           "zh": "核对了配套导出和宽表处理说明。提取官网两份库存示例 PDF 的文本，编号 LIB-001 至 LIB-052 均依次出现一次。A4 各页为 25、27 行，Letter 各页为 23、25、4 行。由维护方推荐，未做应用实测。"
         }
       }
+    },
+    {
+      "id": "eazyreader",
+      "name": {
+        "en": "EazyReader",
+        "zh": "EazyReader"
+      },
+      "url": "https://eazyreader.ai",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "Free desktop Markdown reader and editor for macOS and Windows with a reading-first view and Reading Rooms to group plans, notes and specs by project. Reading does not modify files; Chrome, Firefox and Safari extensions need no account. Requires macOS 26 or later (notarized) or Windows 10/11 (may trigger a SmartScreen warning); proprietary freeware.",
+        "zh": "面向 macOS 和 Windows 的免费 Markdown 阅读与编辑工具，提供以阅读为主的排版视图，并可通过阅读室（Reading Rooms）按项目归类计划、笔记与规格说明。纯阅读不会改动原文件，并提供免登录的 Chrome、Firefox 和 Safari 扩展。需 macOS 26 及以上（已公证）或 Windows 10/11（可能出现 SmartScreen 提示）；专有免费软件，未开源。"
+      },
+      "tags": [
+        "free-tier",
+        "macos",
+        "windows"
+      ],
+      "links": [
+        {
+          "url": "https://eazyreader.ai/#download",
+          "label": {
+            "en": "Download for Mac and Windows",
+            "zh": "下载 Mac 和 Windows 版本"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://eazyreader.ai/",
+          "https://github.com/Chiadok/eazyreader"
+        ],
+        "note": {
+          "en": "Reviewed the official homepage and public storefront repository README for the reading view, editing support, Reading Rooms, macOS 26+ and Windows 10/11 requirements, SmartScreen note and browser extensions. Submitted by an EazyReader team member; proprietary freeware, not open source. No independent application test.",
+          "zh": "核对了官网首页和公开仓库 README 中的阅读视图、编辑支持、阅读室、macOS 26 及以上与 Windows 10/11 要求、SmartScreen 提示及浏览器扩展说明。由 EazyReader 团队成员提交；专有免费软件，未开源。未进行独立应用实测。"
+        }
+      }
+    },
+    {
+      "id": "pdftomd",
+      "name": {
+        "en": "PDFtoMD",
+        "zh": "PDFtoMD"
+      },
+      "url": "https://pdftomd.page/",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Browser-local PDF to Markdown workbench with side-by-side preview, inline editing, PDF H1-H6 heading tag recovery, optional same-page footnotes, batch/ZIP export, and single-file WebAssembly OCR (up to 50 MB / 20 scanned pages, English and Simplified Chinese + English). Processes up to 200 MB and 1,000 pages per text PDF with no account and no file upload; images, complex tables, and LaTeX equations are omitted or require manual review.",
+        "zh": "纯浏览器本地运行的 PDF 转 Markdown 工作台，支持原件与结果并排对照、在线编辑、PDF H1-H6 标题标签恢复、同页脚注、批量/ZIP 导出及单文件浏览器 WebAssembly OCR（限 50 MB / 20 页扫描页，支持英文及简中+英文）。文本型 PDF 单文件支持至 200 MB / 1,000 页，免登录且不上传文件；图片、复杂表格与 LaTeX 公式不自动重建，需人工复核。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Samples",
+            "zh": "对照样例"
+          },
+          "url": "https://github.com/MarxHu/pdf-to-markdown-review-examples"
+        },
+        {
+          "label": {
+            "en": "Privacy",
+            "zh": "隐私说明"
+          },
+          "url": "https://pdftomd.page/privacy/"
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-18",
+        "level": "source-review",
+        "sources": [
+          "https://pdftomd.page/",
+          "https://pdftomd.page/how-it-works/",
+          "https://pdftomd.page/privacy/",
+          "https://github.com/MarxHu/pdf-to-markdown-review-examples"
+        ],
+        "note": {
+          "en": "Checked the official tool pages, privacy disclosure, and CC0 reproducible sample repository (4 self-authored PDFs with unedited Markdown outputs and SHA-256 checksums) for 200 MB/1,000-page local text limits, same-page footnotes, and 50 MB/20-page single-file browser OCR limits. The web app itself is not open source. Submitted by the developer; no independent application test.",
+          "zh": "核对了官方工具页、隐私说明及 CC0 可复现对照样例仓库（含 4 份自研 PDF、未编辑 Markdown 输出与 SHA-256 校验和），确认 200 MB/1,000 页本地文本上限、同页脚注及 50 MB/20 页单文件浏览器 OCR 限制。网页应用本身并非开源。由开发者提交，未进行独立应用实测。"
+        }
+      }
+    },
+    {
+      "id": "mardo",
+      "name": {
+        "en": "Mardo",
+        "zh": "Mardo"
+      },
+      "url": "https://mardoapp.com/",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "Free Markdown reader for iPhone and iPad (iOS/iPadOS 16.4+) that opens local .md files offline with a table of contents and no account required; optional sign-in adds sync and AI tool saving. Reading only without general text editing. Closed source; the developer notes footnotes and raw inline HTML render as literal text and fenced JSON has no syntax coloring.",
+        "zh": "面向 iPhone 和 iPad（iOS/iPadOS 16.4 及以上）的免费 Markdown 阅读器，免登录即可离线打开本地 .md 文件并通过目录跳转；可选登录以同步文档或接入 AI 工具保存文件。仅支持阅读，不提供常规文本编辑。未开源；开发者说明脚注和行内原始 HTML 会原样显示，JSON 代码块无语法高亮。"
+      },
+      "tags": [
+        "free-tier",
+        "ios"
+      ],
+      "links": [
+        {
+          "url": "https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150",
+          "label": {
+            "en": "App Store",
+            "zh": "App Store"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://mardoapp.com/",
+          "https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150"
+        ],
+        "note": {
+          "en": "Checked the official homepage and App Store listing (v1.0.7, free, iOS 16.4+) for offline local .md reading, table of contents and optional sync/AI connections. Rendering limits for footnotes, inline HTML and JSON highlighting are reported by the developer. Submitted by the developer; no independent application test.",
+          "zh": "核对了官网和 App Store 页面（v1.0.7，免费，需 iOS 16.4 及以上）中的本地离线阅读、目录跳转与可选同步/AI 连接说明。脚注、行内 HTML 与 JSON 高亮限制为开发者自述。由开发者提交，未进行独立应用实测。"
+        }
+      }
+    },
+    {
+      "id": "codex-oss-starter",
+      "name": {
+        "en": "Codex OSS Starter",
+        "zh": "Codex OSS Starter"
+      },
+      "url": "https://github.com/DioExodus99/codex-oss-starter",
+      "category": "checking-and-assistance",
+      "parent": null,
+      "description": {
+        "en": "Offline Python 3.10+ CLI that compares two revisions of a local Markdown documentation folder to flag links and anchors that still resolve after headings move or swap but may point to the wrong section, complementing reachability checkers such as lychee. Uses only the Python standard library; does not check remote URLs, and flagged warnings require human review.",
+        "zh": "离线 Python 3.10+ 命令行工具，通过对比两个本地 Markdown 文档目录版本，提示章节调整或同名标题互换后虽仍可打开、但可能指向错误内容的链接与锚点，补充 lychee 等常规可达性检查的盲区。仅依赖 Python 标准库，不检查远程网址，提示结果需人工复核。"
+      },
+      "tags": [
+        "open-source",
+        "cli",
+        "python"
+      ],
+      "links": [
+        {
+          "url": "https://github.com/DioExodus99/codex-oss-starter/tree/main/examples",
+          "label": {
+            "en": "Examples",
+            "zh": "示例"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://github.com/DioExodus99/codex-oss-starter",
+          "https://github.com/DioExodus99/codex-oss-starter/tree/2ff63573d94b21a83110265065f2cb4bf04961a3/examples"
+        ],
+        "note": {
+          "en": "Checked the MIT-licensed repository README and bundled examples for offline revision comparison, Python 3.10+ standard-library execution and human-review boundaries. Submitted by the maintainer; examples were not executed locally in this review.",
+          "zh": "核对了 MIT 许可仓库 README 和自带示例中的离线版本对比逻辑、Python 3.10+ 标准库运行条件与人工复核边界。由维护者提交，本次未在本地运行示例。"
+        }
+      }
+    },
+    {
+      "id": "markdownwise",
+      "name": {
+        "en": "markdownwise",
+        "zh": "markdownwise"
+      },
+      "url": "https://markdownwise.com/",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Hosted web converter for both PDF to Markdown (with multi-column reading order, OCR and an extracted image ZIP) and Markdown to styled PDF (from .md or .zip with images). Free without an account for 10 PDFs/day (up to 250 MB, 800 pages, 45 OCR pages per PDF) and 30 Markdown-to-PDF files/day; one-time passes raise limits. Server-side processing, closed source, no password-protected PDFs, and Markdown to PDF shows raw HTML as text with no manual page breaks.",
+        "zh": "支持 PDF 与 Markdown 双向转换的在线服务：PDF 转 Markdown 支持多栏顺序、扫描页 OCR 与图片打包下载，Markdown 转 PDF 支持 .md 或含图 .zip 及多种版式。免登录每天免费转换 10 份 PDF（单份最高 250 MB / 800 页，每份最多 45 页 OCR）及 30 份 Markdown 转 PDF，另有不自动续费的按期通行证。文件在服务端处理且应用未开源，不支持加密 PDF，转 PDF 时原始 HTML 原样显示且不支持手动分页。"
+      },
+      "tags": [
+        "web",
+        "free-tier"
+      ],
+      "links": [
+        {
+          "url": "https://markdownwise.com/pricing",
+          "label": {
+            "en": "Pricing",
+            "zh": "价格说明"
+          }
+        },
+        {
+          "url": "https://github.com/strivestrat/pdf-to-markdown-benchmark",
+          "label": {
+            "en": "Benchmark",
+            "zh": "评测仓库"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://markdownwise.com/",
+          "https://markdownwise.com/pricing",
+          "https://github.com/strivestrat/pdf-to-markdown-benchmark"
+        ],
+        "note": {
+          "en": "Checked the official homepage, pricing page and author-published benchmark repository for bidirectional conversion, daily free quotas, one-time passes, server-side deletion timing and HTML/page-break limits. The benchmark repository is public, while the hosted converter itself is closed source. Submitted by the team; neither conversion nor benchmarks were run independently.",
+          "zh": "核对了官网、价格说明与作者公开的评测仓库，确认双向转换能力、每日免费额度、一次性通行证、服务端处理与删除说明以及 HTML/分页限制。公开仓库仅含评测脚本，托管服务本身未开源。由团队成员提交，未独立运行转换或复现评测。"
+        }
+      }
+    },
+    {
+      "id": "qiayan-markdown-zip-link-checker",
+      "name": {
+        "en": "Qiayan Markdown ZIP Link Checker",
+        "zh": "Qiayan Markdown ZIP Link Checker"
+      },
+      "url": "https://tools.qiayanai.com/tools/markdown-zip-link-checker/",
+      "category": "checking-and-assistance",
+      "parent": null,
+      "description": {
+        "en": "Browser-local checker that inspects a packaged .zip of Markdown files and attachments for missing or invalid relative links and image paths without extracting the archive or uploading files, and exports a CSV report. Free with no sign-in; limited to 30 MiB ZIPs with UTF-8 Markdown, checks only paths inside the archive (not external URLs), and is closed source.",
+        "zh": "在浏览器本地运行的压缩包链接检查工具，无需解压或上传文件，即可核查打包好的 Markdown 与附件 ZIP 中缺失或无效的相对链接和图片路径，并导出 CSV 报告。免费免登录，限 30 MiB 以内的 ZIP 与 UTF-8 编码 Markdown，仅检查包内路径而不验证外部网址，未开源。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://tools.qiayanai.com/tools/markdown-zip-link-checker/"
+        ],
+        "note": {
+          "en": "Checked the official tool page for browser-local ZIP inspection, 30 MiB and UTF-8 limits, relative path scope and CSV report export. The sample archive test was reported by the developer; closed source and no independent application test.",
+          "zh": "核对了官方工具页中的浏览器本地 ZIP 检查、30 MiB 与 UTF-8 限制、相对路径检查范围及 CSV 报告导出说明。示例压缩包测试为开发者自述；未开源，本次未进行独立实测。"
+        }
+      }
+    },
+    {
+      "id": "pdfmdtools-markdown-to-pdf",
+      "name": {
+        "en": "PDFMDTools Markdown to PDF",
+        "zh": "PDFMDTools Markdown to PDF"
+      },
+      "url": "https://pdfmdtools.com/markdown-to-pdf",
+      "category": "conversion-tools",
+      "parent": null,
+      "description": {
+        "en": "Free browser-local Markdown-to-PDF converter (no account or upload) with optional page breaks before each H2, pre-download PDF pagination review, column-fit tables, and clicking a table row in PDF review to return to its Markdown source line. Supports A4/Letter, portrait/landscape and margin controls. Proprietary; live preview and exported PDF can wrap differently, fonts map to built-in PDF fonts, and long sections may still span pages.",
+        "zh": "免登录、在浏览器本地运行的免费 Markdown 转 PDF 工具，支持按 H2 标题自动分页、下载前核对 PDF 分页效果、按内容适配表格列宽，以及在 PDF 审阅视图中点击表格行跳回对应 Markdown 源码行。支持 A4/Letter、纵横版与页边距设置。专有工具未开源，实时预览与导出 PDF 的换行可能存在差异，字体映射到 PDF 内置字体，较长章节仍可能跨页。"
+      },
+      "tags": [
+        "web"
+      ],
+      "links": [
+        {
+          "url": "https://pdfmdtools.com/markdown-to-pdf#shift-cards",
+          "label": {
+            "en": "Pagination example",
+            "zh": "分页示例"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-24",
+        "level": "source-review",
+        "sources": [
+          "https://pdfmdtools.com/markdown-to-pdf",
+          "https://pdfmdtools.com/markdown-to-pdf#shift-cards"
+        ],
+        "note": {
+          "en": "Checked the official tool page and three-shift pagination example for browser-local PDF export, H2 page breaks, PDF review, font mapping and wrapping disclaimers. Submitted by the maintainer; proprietary free tool, no independent application test.",
+          "zh": "核对了官方工具页与三班倒分页示例中的浏览器本地导出、H2 分页、PDF 审阅、字体映射及换行差异说明。由维护者提交，专有免费工具，未进行独立应用实测。"
+        }
+      }
     }
   ]
 }
