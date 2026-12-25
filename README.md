@@ -465,6 +465,9 @@ Prioritize capture and task management, and check Markdown export if migration m
 - [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) - A self-hosted Kanban board that stores task cards as Markdown files.<br>
   <span>`Open source`</span>
 
+- [Kanban Pro](https://goodguyapps.com/) - Free, closed-source desktop Markdown project manager that stores each ticket as a .md file with YAML frontmatter in a local folder and shows the same files as Board, List, Calendar and Gantt views, with nested Markdown docs beside them. Includes a command-line tool and a local MCP server so scripts and coding agents can update tickets. No account is needed. There is no mobile or web app, and it manages only the folder opened as a board.<br>
+  <span>`macOS` · `Windows` · `Linux` · `Free option` · [Guide](https://goodguyapps.com/guides/markdown-project-manager/)</span>
+
 <a id="网站生成与排版"></a>
 
 ## Website Generation and Typesetting

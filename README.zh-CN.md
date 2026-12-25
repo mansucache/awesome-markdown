@@ -443,6 +443,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Tasks.md](https://github.com/BaldissaraMatheus/Tasks.md) - 以 Markdown 文件保存任务，通过自托管看板管理进度，适合希望保留文本文件工作流的任务管理。<br>
   <span>`开源`</span>
 
+- [Kanban Pro](https://goodguyapps.com/) - 桌面端 Markdown 项目管理工具：每个工单都是本地文件夹中带 YAML frontmatter 的 .md 文件，同一批文件可用看板、列表、日历和甘特图查看，并可在旁边维护多级 Markdown 文档。附带命令行工具和本地 MCP 服务，便于脚本和编程智能体更新工单。免费且无需账号，未开源；没有移动端或网页版，只管理作为看板打开的文件夹。<br>
+  <span>`macOS` · `Windows` · `Linux` · `提供免费方案` · [使用指南](https://goodguyapps.com/guides/markdown-project-manager/)</span>
+
 ## 网站生成与排版
 
 - [BrewPage](https://brewpage.app/) - 通过浏览器编辑器、REST API 或 MCP，将 Markdown 发布为可分享网页的托管服务，无需账号。无个人资料时页面最多保留 30 天，关联个人资料后最多 90 天，单页上限 5 MB；不渲染 Mermaid、数学公式等部分扩展语法。<br>
