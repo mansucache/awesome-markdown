@@ -3723,6 +3723,49 @@
       }
     },
     {
+      "id": "kanban-pro",
+      "name": {
+        "en": "Kanban Pro",
+        "zh": "Kanban Pro"
+      },
+      "url": "https://goodguyapps.com/",
+      "category": "notes-and-task-lists",
+      "parent": null,
+      "description": {
+        "en": "Free, closed-source desktop Markdown project manager that stores each ticket as a .md file with YAML frontmatter in a local folder and shows the same files as Board, List, Calendar and Gantt views, with nested Markdown docs beside them. Includes a command-line tool and a local MCP server so scripts and coding agents can update tickets. No account is needed. There is no mobile or web app, and it manages only the folder opened as a board.",
+        "zh": "桌面端 Markdown 项目管理工具：每个工单都是本地文件夹中带 YAML frontmatter 的 .md 文件，同一批文件可用看板、列表、日历和甘特图查看，并可在旁边维护多级 Markdown 文档。附带命令行工具和本地 MCP 服务，便于脚本和编程智能体更新工单。免费且无需账号，未开源；没有移动端或网页版，只管理作为看板打开的文件夹。"
+      },
+      "tags": [
+        "macos",
+        "windows",
+        "linux",
+        "free-tier"
+      ],
+      "links": [
+        {
+          "url": "https://goodguyapps.com/guides/markdown-project-manager/",
+          "label": {
+            "en": "Guide",
+            "zh": "使用指南"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-25",
+        "level": "source-review",
+        "sources": [
+          "https://goodguyapps.com/guides/markdown-project-manager/",
+          "https://goodguyapps.com/pricing/",
+          "https://github.com/donkruger/Kanban/releases"
+        ],
+        "note": {
+          "en": "Checked the official guide, pricing page and release downloads for file storage, views, CLI and MCP server, platforms, price and stated limits. Submitted by the developer; proprietary free app, no independent application test.",
+          "zh": "核对了官方指南、价格页与发布下载页中的文件存储方式、视图、命令行与 MCP 服务、支持平台、价格及已说明的限制。由开发者提交，专有免费应用，未进行独立应用实测。"
+        }
+      }
+    },
+    {
       "id": "brewpage",
       "name": {
         "en": "BrewPage",

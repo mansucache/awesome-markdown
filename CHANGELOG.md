@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-25
+
+- Added Kanban Pro to Notes and Task Lists, for planning a project from ticket files in Markdown.「便签与清单」新增 Kanban Pro，可用 Markdown 工单文件规划项目。
+
 ## 2026-12-24
 
 - Added EazyReader for macOS/Windows Markdown reading with Reading Rooms and Mardo for offline iPhone/iPad reading.「Markdown 编辑器与阅读器」新增 EazyReader（支持阅读室的桌面阅读与编辑工具）与 Mardo（iPhone/iPad 本地离线阅读器）。
