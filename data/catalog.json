@@ -6060,6 +6060,47 @@
       }
     },
     {
+      "id": "readanydoc",
+      "name": {
+        "en": "ReadAnyDoc",
+        "zh": "ReadAnyDoc"
+      },
+      "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+      "category": "to-markdown",
+      "parent": null,
+      "description": {
+        "en": "Converts PDFs, scans, photos and Office files to Markdown with a vision model, and returns the page and position of each block. Pages go to Claude on your own API key by default; OpenAI or a local model can be used instead.",
+        "zh": "使用视觉模型将 PDF、扫描件、照片与 Office 文档转换为 Markdown，并返回每个内容块所在的页码和位置。默认使用你自己的 API 密钥将页面发送给 Claude，也可改用 OpenAI 或本地模型。"
+      },
+      "tags": [
+        "open-source",
+        "python",
+        "cli"
+      ],
+      "links": [
+        {
+          "url": "https://readanydoc.com/docs/",
+          "label": {
+            "en": "Documentation",
+            "zh": "文档"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-26",
+        "level": "source-review",
+        "sources": [
+          "https://github.com/arpitpatel25/ReadAnyDoc",
+          "https://readanydoc.com/docs/concepts/models/"
+        ],
+        "note": {
+          "en": "Submitted by the project's maintainer. Description matches the README and model documentation. This is source review, not a functional or performance test.",
+          "zh": "由项目维护者提交，描述与 README 及模型文档一致。此为来源核验，不是功能或性能实测。"
+        }
+      }
+    },
+    {
       "id": "obsidian-web-clipper",
       "name": {
         "en": "Obsidian Web Clipper",

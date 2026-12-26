@@ -713,6 +713,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Marker](https://github.com/datalab-to/marker) - 将 PDF 等文档转为 Markdown 或 JSON，可选用 LLM 辅助。代码与模型权重采用不同许可证，运行依赖取决于模式和硬件。<br>
   <span>`开源` · `Python` · `CLI`</span>
 
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - 使用视觉模型将 PDF、扫描件、照片与 Office 文档转换为 Markdown，并返回每个内容块所在的页码和位置。默认使用你自己的 API 密钥将页面发送给 Claude，也可改用 OpenAI 或本地模型。<br>
+  <span>`开源` · `Python` · `CLI` · [文档](https://readanydoc.com/docs/)</span>
+
 - [Obsidian Web Clipper](https://github.com/obsidianmd/obsidian-clipper) - 官方浏览器剪藏扩展，将网页内容与高亮保存为 Markdown，并通过模板统一资料采集格式。<br>
   <span>`开源` · [官网](https://obsidian.md/clipper)</span>
 

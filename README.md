@@ -757,6 +757,9 @@ Choose by input format and execution environment; check headings, tables, images
 - [Marker](https://github.com/datalab-to/marker) - Converts PDF and other documents into Markdown or JSON, with optional LLM assistance. Code and model weights use separate licenses; runtime requirements depend on mode and hardware.<br>
   <span>`Open source` · `Python` · `CLI`</span>
 
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Converts PDFs, scans, photos and Office files to Markdown with a vision model, and returns the page and position of each block. Pages go to Claude on your own API key by default; OpenAI or a local model can be used instead.<br>
+  <span>`Open source` · `Python` · `CLI` · [Documentation](https://readanydoc.com/docs/)</span>
+
 - [Obsidian Web Clipper](https://github.com/obsidianmd/obsidian-clipper) - An official browser extension that saves web content and highlights as Markdown, with templates for repeatable clipping workflows.<br>
   <span>`Open source` · [Website](https://obsidian.md/clipper)</span>
 

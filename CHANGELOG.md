@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-26
+
+- Added ReadAnyDoc to To Markdown for converting PDFs, scans and Office files with a vision model, with page positions and model options noted.「转为 Markdown」新增 ReadAnyDoc，可用视觉模型转换 PDF、扫描件与 Office 文档，并注明页面位置与模型选项。
+
 ## 2026-12-24
 
 - Added EazyReader for macOS/Windows Markdown reading with Reading Rooms and Mardo for offline iPhone/iPad reading.「Markdown 编辑器与阅读器」新增 EazyReader（支持阅读室的桌面阅读与编辑工具）与 Mardo（iPhone/iPad 本地离线阅读器）。
