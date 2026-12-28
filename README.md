@@ -931,3 +931,7 @@ Recommend a tool, correct information or share a concrete usage experience throu
 See [what changed](CHANGELOG.md) or [subscribe to commits (Atom)](https://github.com/mansucache/awesome-markdown/commits/main.atom).
 
 This list is released under [CC0-1.0](LICENSE). Linked tools have their own licenses.
+
+- [SVG Diagram](https://github.com/tonyzedginidze/svgdiagram) - 1,073 open-source editable SVG diagram templates across 15 languages, with a local CLI, stdio MCP server, Obsidian/VS Code/Joplin/Logseq plugins, and free no-login browser studio.<br>
+  <span>`Open source` · `JavaScript` · [Website](https://svgdiagram.ai/)</span>
+
