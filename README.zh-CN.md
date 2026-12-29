@@ -337,6 +337,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Knovum](https://github.com/madebyzan/knovum) - 本地优先的知识工作区，内置 Markdown 编辑器并支持 Markdown 直接导入导出，笔记与 PDF、音频、网页同处一块无限画布，提供本机转录与带原文引用的问答。<br>
   <span>`开源` · `macOS` · `Windows` · `提供免费方案`</span>
 
+- [Rustidian](https://github.com/MasihMoafi/rustidian) - 在 Linux 上直接打开现有的 Obsidian 仓库，无需导入 Markdown 文件。可查看反向链接，安装可选的 Drawboard 插件后还可编辑绘图。不支持 Obsidian 插件、白板（Canvas）或数据库（Bases）。<br>
+  <span>`开源` · `Linux` · [体验示例笔记本](https://masihmoafi.com/rustidian/draw/index.html)</span>
+
 ### 长篇写作
 
 重点比较章节组织、大纲、历史版本与最终导出格式。
