@@ -347,6 +347,9 @@ Check storage, linking and migration. Markdown typing shortcuts do not mean note
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace with a built-in Markdown editor and direct Markdown import and export, keeping notes on one canvas with PDFs, audio and webpages, with on-device transcription and cited answers.<br>
   <span>`Open source` · `macOS` · `Windows` · `Free option`</span>
 
+- [Rustidian](https://github.com/MasihMoafi/rustidian) - Opens an existing Obsidian vault on Linux without importing the Markdown files. Follow backlinks and edit drawings with the optional Drawboard plugin. Obsidian plugins, Canvas and Bases are unsupported.<br>
+  <span>`Open source` · `Linux` · [Try the sample notebook](https://masihmoafi.com/rustidian/draw/index.html)</span>
+
 <a id="长篇写作"></a>
 
 ### Long-form Writing

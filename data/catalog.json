@@ -7863,6 +7863,47 @@
           "zh": "核对了官方工具页与三班倒分页示例中的浏览器本地导出、H2 分页、PDF 审阅、字体映射及换行差异说明。由维护者提交，专有免费工具，未进行独立应用实测。"
         }
       }
+    },
+    {
+      "id": "rustidian",
+      "name": {
+        "en": "Rustidian",
+        "zh": "Rustidian"
+      },
+      "url": "https://github.com/MasihMoafi/rustidian",
+      "category": "notes-and-knowledge-management",
+      "parent": null,
+      "description": {
+        "en": "Opens an existing Obsidian vault on Linux without importing the Markdown files. Follow backlinks and edit drawings with the optional Drawboard plugin. Obsidian plugins, Canvas and Bases are unsupported.",
+        "zh": "在 Linux 上直接打开现有的 Obsidian 仓库，无需导入 Markdown 文件。可查看反向链接，安装可选的 Drawboard 插件后还可编辑绘图。不支持 Obsidian 插件、白板（Canvas）或数据库（Bases）。"
+      },
+      "tags": [
+        "open-source",
+        "linux"
+      ],
+      "links": [
+        {
+          "url": "https://masihmoafi.com/rustidian/draw/index.html",
+          "label": {
+            "en": "Try the sample notebook",
+            "zh": "体验示例笔记本"
+          }
+        }
+      ],
+      "status": "active",
+      "review": {
+        "date": "2026-12-29",
+        "level": "source-review",
+        "sources": [
+          "https://github.com/MasihMoafi/rustidian/blob/v0.1.16/README.md#compatibility",
+          "https://github.com/MasihMoafi/rustidian/blob/v0.1.16/README.md#drawboard",
+          "https://github.com/MasihMoafi/rustidian/blob/v0.1.16/LICENSE"
+        ],
+        "note": {
+          "en": "Checked the license, vault compatibility and Drawboard setup in 0.1.16. Drawboard supports part of the Excalidraw format. The macOS build is a preview. Submitted by the maintainer with AI assistance. No independent desktop test.",
+          "zh": "核对了 0.1.16 版的许可证、仓库兼容性和 Drawboard 安装说明。Drawboard 仅支持部分 Excalidraw 格式。macOS 版为预览版。由维护者在 AI 协助下提交，未独立实测桌面应用。"
+        }
+      }
     }
   ]
 }

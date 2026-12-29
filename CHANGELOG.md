@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-29
+
+- Added Rustidian for opening existing Markdown vaults on Linux.「笔记与知识管理软件」新增 Rustidian，可在 Linux 上直接打开现有的 Markdown 笔记仓库。
+
 ## 2026-12-24
 
 - Added EazyReader for macOS/Windows Markdown reading with Reading Rooms and Mardo for offline iPhone/iPad reading.「Markdown 编辑器与阅读器」新增 EazyReader（支持阅读室的桌面阅读与编辑工具）与 Mardo（iPhone/iPad 本地离线阅读器）。
