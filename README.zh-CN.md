@@ -222,6 +222,9 @@ Markdown 原生文件、Markdown 输入快捷语法、Markdown 导入导出是�
 - [Mardo](https://mardoapp.com/) - 面向 iPhone 和 iPad（iOS/iPadOS 16.4 及以上）的免费 Markdown 阅读器，免登录即可离线打开本地 .md 文件并通过目录跳转；可选登录以同步文档或接入 AI 工具保存文件。仅支持阅读，不提供常规文本编辑。未开源；开发者说明脚注和行内原始 HTML 会原样显示，JSON 代码块无语法高亮。<br>
   <span>`提供免费方案` · `iOS` · [App Store](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)</span>
 
+- [Folia for Mac](https://www.foliapad.com/) - 直接编辑本地 Markdown 文件，边写边看排版效果。可将笔记置顶在其他应用上方，方便在通话时逐项勾选任务。仅支持搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac。试用 3 天后，需一次性购买许可才能继续编辑。<br>
+  <span>`macOS`</span>
+
 ### 笔记与知识管理软件
 
 关注内容保存方式、链接组织与迁移能力。以 Markdown 输入内容，并不意味着笔记以 .md 文件保存。

@@ -1,5 +1,9 @@
 # Changelog / 更新记录
 
+## 2026-12-30
+
+- Added Folia for Mac to Markdown Editors and Readers for editing local files in a floating window.「Markdown 编辑器与阅读器」新增 Folia for Mac，可在置顶窗口中编辑本地文件。
+
 ## 2026-12-24
 
 - Added EazyReader for macOS/Windows Markdown reading with Reading Rooms and Mardo for offline iPhone/iPad reading.「Markdown 编辑器与阅读器」新增 EazyReader（支持阅读室的桌面阅读与编辑工具）与 Mardo（iPhone/iPad 本地离线阅读器）。

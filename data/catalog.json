@@ -7863,6 +7863,39 @@
           "zh": "核对了官方工具页与三班倒分页示例中的浏览器本地导出、H2 分页、PDF 审阅、字体映射及换行差异说明。由维护者提交，专有免费工具，未进行独立应用实测。"
         }
       }
+    },
+    {
+      "id": "folia-for-mac",
+      "name": {
+        "en": "Folia for Mac",
+        "zh": "Folia for Mac"
+      },
+      "url": "https://www.foliapad.com/",
+      "category": "dedicated-markdown-editors",
+      "parent": null,
+      "description": {
+        "en": "Edit a local Markdown file with inline formatting and keep it above other apps, for example to check off tasks during a call. Requires macOS 14 or later on Apple silicon. Continued editing after the three-day trial requires a one-time purchase.",
+        "zh": "直接编辑本地 Markdown 文件，边写边看排版效果。可将笔记置顶在其他应用上方，方便在通话时逐项勾选任务。仅支持搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac。试用 3 天后，需一次性购买许可才能继续编辑。"
+      },
+      "tags": [
+        "macos"
+      ],
+      "links": [],
+      "status": "active",
+      "review": {
+        "date": "2026-12-30",
+        "level": "source-review",
+        "sources": [
+          "https://www.foliapad.com/",
+          "https://www.foliapad.com/float",
+          "https://www.foliapad.com/download",
+          "https://www.foliapad.com/terms"
+        ],
+        "note": {
+          "en": "Checked the official pages for in-place Markdown editing, floating notes, system requirements and trial terms. Submitted by the developer; closed source. No independent application test.",
+          "zh": "核对了官网关于直接编辑本地 Markdown 文件、笔记置顶、系统要求和试用条款的说明。由开发者提交，未开源，未进行独立应用实测。"
+        }
+      }
     }
   ]
 }

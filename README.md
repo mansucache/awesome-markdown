@@ -230,6 +230,9 @@ Choose source editing, WYSIWYG or a separate previewer first; then compare docum
 - [Mardo](https://mardoapp.com/) - Free Markdown reader for iPhone and iPad (iOS/iPadOS 16.4+) that opens local .md files offline with a table of contents and no account required; optional sign-in adds sync and AI tool saving. Reading only without general text editing. Closed source; the developer notes footnotes and raw inline HTML render as literal text and fenced JSON has no syntax coloring.<br>
   <span>`Free option` · `iOS` · [App Store](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)</span>
 
+- [Folia for Mac](https://www.foliapad.com/) - Edit a local Markdown file with inline formatting and keep it above other apps, for example to check off tasks during a call. Requires macOS 14 or later on Apple silicon. Continued editing after the three-day trial requires a one-time purchase.<br>
+  <span>`macOS`</span>
+
 <a id="笔记与知识管理软件"></a>
 
 ### Notes and Knowledge Management
